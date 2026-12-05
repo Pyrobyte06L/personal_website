@@ -14,7 +14,9 @@ function SubjectCard({ subject }: { subject: Subject }) {
   const { lang, t } = useI18n();
   return (
     <li className="card subject">
-      <h4 className="subject__name">{t(`subjects.${subject.id}.name`)}</h4>
+      <h4 className="subject__name" lang={subject.officialEn && lang !== 'en' ? 'en' : undefined}>
+        {t(`subjects.${subject.id}.name`)}
+      </h4>
       <p className="card__text">{t(`subjects.${subject.id}.desc`)}</p>
       {subject.project && (
         <p className="subject__related">

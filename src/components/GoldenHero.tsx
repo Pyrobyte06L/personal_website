@@ -76,7 +76,7 @@ export function GoldenHero() {
           </div>
         </div>
 
-        <nav className="hero__tiles" aria-label={t('common.navLabel')}>
+        <nav className="hero__tiles" aria-label={t('home.tilesLabel')}>
           <ul>
             {TILES.map((tile, k) => {
               const sq = squares[k + 1];

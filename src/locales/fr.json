@@ -71,7 +71,8 @@
       "planned": "Prévu"
     },
     "team": "Projet d'équipe",
-    "solo": "Projet individuel"
+    "solo": "Projet individuel",
+    "languageFooter": "Langue (pied de page)"
   },
   "home": {
     "eq": "φ = (1 + √5) / 2 ≈ 1.618",
@@ -125,7 +126,8 @@
         "title": "Trois langues de travail",
         "text": "Russe (langue maternelle), anglais (C1), français (B1)."
       }
-    }
+    },
+    "tilesLabel": "Sections"
   },
   "education": {
     "kicker": "§03",
@@ -317,7 +319,11 @@
         "J'ai remporté le Bastau Hackathon avec un projet de visualisation 3D en C++, ce qui m'a valu une offre de stage.",
         "J'ai implémenté des méthodes de parcours d'arbre binaire de recherche pour suivre les transactions à partir d'une entreprise sélectionnée et trouver un chemin entre entreprises.",
         "J'ai optimisé les performances du code de visualisation C++ et intégré les retours de revue de code de l'équipe."
-      ]
+      ],
+      "stack": {
+        "bst": "Structures de données (BST)",
+        "viz3d": "Visualisation 3D"
+      }
     },
     "projectsTitle": "Projets",
     "stackLabel": "Technologies",

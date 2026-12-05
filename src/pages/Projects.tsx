@@ -77,6 +77,7 @@ export function Projects() {
             </ul>
             <ul className="chips" aria-label={t('projects.stackLabel')}>
               {INTERNSHIP.stack.map((s) => <li key={s} className="chip chip--mono">{s}</li>)}
+              {INTERNSHIP.stackKeys.map((k) => <li key={k} className="chip chip--mono">{t(`projects.internship.stack.${k}`)}</li>)}
             </ul>
           </div>
         </Reveal>

@@ -32,6 +32,7 @@ export function NeuralBackground() {
     let cursor: { x: number; y: number } | null = null;
     let raf = 0;
     let running = false;
+    let inView = false; // the animation runs only when the hero is visible AND the tab is visible (review R-15)
     let lastPulse = 0;
     let colors = { node: '', edge: '', accent: '' };
 
@@ -137,7 +138,7 @@ export function NeuralBackground() {
     };
 
     const start = () => {
-      if (reduced || running || document.hidden) return;
+      if (reduced || running || document.hidden || !inView) return;
       running = true;
       raf = requestAnimationFrame(step);
     };
@@ -166,7 +167,8 @@ export function NeuralBackground() {
     const resizeObserver = new ResizeObserver(resize);
     resizeObserver.observe(host);
     const visibilityObserver = new IntersectionObserver((entries) => {
-      if (entries[0]?.isIntersecting) start();
+      inView = entries[0]?.isIntersecting ?? false;
+      if (inView) start();
       else stop();
     });
     visibilityObserver.observe(host);

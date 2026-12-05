@@ -1,9 +1,6 @@
 export const SITE = {
-  owner: 'Miroslav Sklyar',
   github: 'https://github.com/Pyrobyte06L',
   linkedin: 'https://www.linkedin.com/in/miroslav-sklyar-5ba546385/',
-  /** Public URL of the deployed site */
-  url: 'https://24b031107.freedev.app',
 };
 
 /**

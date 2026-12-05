@@ -10,7 +10,10 @@ import { seededRandom } from '../lib/golden';
  */
 export function EmbeddingPlot() {
   const { t } = useI18n();
-  const [active, setActive] = useState<string | null>(null);
+  // hovered/focused = temporary highlight; pinned = toggled by click (the only state in aria-pressed, review R-10)
+  const [hovered, setHovered] = useState<string | null>(null);
+  const [pinned, setPinned] = useState<string | null>(null);
+  const active = pinned ?? hovered;
 
   const points = useMemo(() => {
     const random = seededRandom(42);
@@ -54,12 +57,12 @@ export function EmbeddingPlot() {
             <button
               type="button"
               className={`legend-btn legend-btn--${c.id}`}
-              aria-pressed={active === c.id}
-              onMouseEnter={() => setActive(c.id)}
-              onMouseLeave={() => setActive(null)}
-              onFocus={() => setActive(c.id)}
-              onBlur={() => setActive(null)}
-              onClick={() => setActive(active === c.id ? null : c.id)}
+              aria-pressed={pinned === c.id}
+              onMouseEnter={() => setHovered(c.id)}
+              onMouseLeave={() => setHovered(null)}
+              onFocus={() => setHovered(c.id)}
+              onBlur={() => setHovered(null)}
+              onClick={() => setPinned(pinned === c.id ? null : c.id)}
             >
               <span className="legend-btn__dot" aria-hidden="true" />
               {t(`activities.clusters.${c.id}`)}

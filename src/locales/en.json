@@ -2,14 +2,38 @@
   "meta": {
     "siteName": "Miroslav Sklyar",
     "pages": {
-      "home": { "title": "Miroslav Sklyar — student, software & ML", "description": "Personal website of Miroslav Sklyar, third-year Computer Systems and Software student at KBTU, moving toward machine learning and data science." },
-      "projects": { "title": "Projects", "description": "Internship at Bastau and projects: KBTU Study Hub, Bank Marketing Classification, SignText and Research University System." },
-      "education": { "title": "Education", "description": "Education of Miroslav Sklyar: KBTU, Computer Systems and Software, Gymnasium No. 4 in Almaty and a learning portfolio." },
-      "activities": { "title": "Activities", "description": "Achievements, extracurricular activities, hobbies and skills of Miroslav Sklyar." },
-      "plans": { "title": "Plans", "description": "Future study and career plans: Master's degree in France, then work as an ML engineer or data scientist." },
-      "contact": { "title": "Contact", "description": "Contact Miroslav Sklyar through a form, GitHub or LinkedIn." },
-      "privacy": { "title": "Privacy", "description": "What data this website collects and why." },
-      "notFound": { "title": "Page not found", "description": "This page does not exist." }
+      "home": {
+        "title": "Miroslav Sklyar — student, software & ML",
+        "description": "Personal website of Miroslav Sklyar, third-year Computer Systems and Software student at KBTU, moving toward machine learning and data science."
+      },
+      "projects": {
+        "title": "Projects",
+        "description": "Internship at Bastau and projects: KBTU Study Hub, Bank Marketing Classification, SignText and Research University System."
+      },
+      "education": {
+        "title": "Education",
+        "description": "Education of Miroslav Sklyar: KBTU, Computer Systems and Software, Gymnasium No. 4 in Almaty and a learning portfolio."
+      },
+      "activities": {
+        "title": "Activities",
+        "description": "Achievements, extracurricular activities, hobbies and skills of Miroslav Sklyar."
+      },
+      "plans": {
+        "title": "Plans",
+        "description": "Future study and career plans: Master's degree in France, then work as an ML engineer or data scientist."
+      },
+      "contact": {
+        "title": "Contact",
+        "description": "Contact Miroslav Sklyar through a form, GitHub or LinkedIn."
+      },
+      "privacy": {
+        "title": "Privacy",
+        "description": "What data this website collects and why."
+      },
+      "notFound": {
+        "title": "Page not found",
+        "description": "This page does not exist."
+      }
     }
   },
   "common": {
@@ -25,17 +49,30 @@
       "privacy": "privacy"
     },
     "language": "Language",
-    "theme": { "toLight": "Switch to light theme", "toDark": "Switch to dark theme" },
-    "menu": { "open": "Open menu", "close": "Close menu", "title": "Menu", "themeLabel": "Theme" },
+    "theme": {
+      "toLight": "Switch to light theme",
+      "toDark": "Switch to dark theme"
+    },
+    "menu": {
+      "open": "Open menu",
+      "close": "Close menu",
+      "title": "Menu",
+      "themeLabel": "Theme"
+    },
     "footer": {
       "rights": "© {year} Miroslav Sklyar",
       "built": "Built with React and TypeScript · hosted on InfinityFree",
       "privacy": "Privacy"
     },
     "newTab": "(opens in a new tab)",
-    "status": { "completed": "Completed", "inProgress": "In progress", "planned": "Planned" },
+    "status": {
+      "completed": "Completed",
+      "inProgress": "In progress",
+      "planned": "Planned"
+    },
     "team": "Team project",
-    "solo": "Individual project"
+    "solo": "Individual project",
+    "languageFooter": "Language (footer)"
   },
   "home": {
     "eq": "φ = (1 + √5) / 2 ≈ 1.618",
@@ -45,11 +82,24 @@
     "ctaProjects": "explore projects",
     "ctaContact": "get in touch",
     "tiles": {
-      "projects": { "title": "Projects", "sub": "Software engineering intern · 4 projects", "sub2": "Bastau · Study Hub · SignText" },
-      "education": { "title": "Education", "sub": "KBTU · 2024 – 2028" },
-      "activities": { "title": "Activities" },
-      "plans": { "title": "Plans" },
-      "contact": { "title": "Contact" }
+      "projects": {
+        "title": "Projects",
+        "sub": "Software engineering intern · 4 projects",
+        "sub2": "Bastau · Study Hub · SignText"
+      },
+      "education": {
+        "title": "Education",
+        "sub": "KBTU · 2024 – 2028"
+      },
+      "activities": {
+        "title": "Activities"
+      },
+      "plans": {
+        "title": "Plans"
+      },
+      "contact": {
+        "title": "Contact"
+      }
     },
     "spiralNote": "The layout follows the golden ratio: each square is φ times smaller than the previous one.",
     "nowTitle": "Right now",
@@ -60,11 +110,24 @@
     ],
     "highlightsTitle": "Highlights",
     "highlights": {
-      "hackathon": { "title": "Bastau Hackathon winner", "text": "A C++ 3D visualization project that led to an internship offer." },
-      "internship": { "title": "Software Engineer Intern", "text": "Bastau, Almaty · Dec 2025 – Feb 2026." },
-      "kbtu": { "title": "KBTU, 3rd year", "text": "Computer Systems and Software, expected graduation 2028." },
-      "languages": { "title": "Three working languages", "text": "Russian (native), English (C1), French (B1)." }
-    }
+      "hackathon": {
+        "title": "Bastau Hackathon winner",
+        "text": "A C++ 3D visualization project that led to an internship offer."
+      },
+      "internship": {
+        "title": "Software Engineer Intern",
+        "text": "Bastau, Almaty · Dec 2025 – Feb 2026."
+      },
+      "kbtu": {
+        "title": "KBTU, 3rd year",
+        "text": "Computer Systems and Software, expected graduation 2028."
+      },
+      "languages": {
+        "title": "Three working languages",
+        "text": "Russian (native), English (C1), French (B1)."
+      }
+    },
+    "tilesLabel": "Sections"
   },
   "education": {
     "kicker": "§03",
@@ -116,39 +179,132 @@
     }
   },
   "subjects": {
-    "pp1": { "name": "Programming Principles I", "desc": "My first programming course, in C++: variables, control flow, functions, arrays and strings, and basic problem solving." },
-    "calc1": { "name": "Calculus 1", "desc": "Limits, derivatives and integrals of functions of one variable and their applications." },
-    "linalg": { "name": "Linear Algebra for Engineers", "desc": "Matrices, systems of linear equations, vector spaces and eigenvalues — the mathematical base of machine learning." },
-    "ict": { "name": "Information and Communication Technologies", "desc": "An overview of computer systems, networks, the internet, data and the basics of information security." },
-    "english": { "name": "Foreign language: English (Upper-intermediate, B2)" },
-    "sociopolitical": { "name": "Socio-political knowledge (political science, sociology, cultural studies, psychology)" },
-    "pp2": { "name": "Programming Principles II", "desc": "Programming in Python: data structures in practice, modules, files, the basics of objects and small applications." },
-    "calc2": { "name": "Calculus 2", "desc": "Series, functions of several variables, partial derivatives and multiple integrals." },
-    "discrete": { "name": "Discrete Structures", "desc": "Logic, sets, relations, combinatorics, graphs and proofs used in computer science." },
-    "history": { "name": "History of Kazakhstan" },
-    "algo": { "name": "Algorithms and Data Structures", "desc": "Complexity analysis, sorting and searching, trees, heaps, hash tables and graph algorithms — later useful in my internship, where I worked with binary search trees." },
-    "db": { "name": "Databases", "desc": "The relational model, SQL, ER modelling, normalization and transactions, with PostgreSQL." },
-    "stats": { "name": "Statistics", "desc": "Descriptive statistics, probability distributions, estimation and hypothesis testing." },
-    "physics": { "name": "Physics I", "desc": "Mechanics and the basics of physical modelling." },
-    "kazakh": { "name": "General Kazakh Language 1 (A1) and 2 (A2)" },
-    "pe": { "name": "Physical education" },
-    "introml": { "name": "Introduction to Machine Learning", "desc": "Supervised learning, regression and classification, model evaluation and cross-validation." },
-    "oop": { "name": "Object-Oriented Programming and Design", "desc": "Classes, inheritance, interfaces, design patterns and UML, in Java." },
-    "os": { "name": "Operating Systems and System Programming", "desc": "Processes and threads, scheduling, memory management, file systems and system calls on Linux." },
-    "webdev": { "name": "Web Development", "desc": "Front-end and back-end development, REST APIs and authentication." },
-    "se": { "name": "Software Engineering", "desc": "Requirements, design, testing and the software process — this website is part of the course." },
-    "ml": { "name": "Machine Learning", "desc": "A deeper look at machine-learning models and methods." },
-    "arch": { "name": "Computer Architecture", "desc": "How processors, memory and instruction sets work." },
-    "diffeq": { "name": "Differential Equations", "desc": "Ordinary differential equations and methods for solving them." },
-    "ee": { "name": "Foundations of Electrical Engineering I", "desc": "Electric circuits and their basic laws." },
-    "philosophy": { "name": "Philosophy" },
-    "networks": { "name": "IT Infrastructure and Computer Networks", "desc": "Network models, protocols and IT infrastructure." },
-    "electronics": { "name": "Electronics and Digital Design", "desc": "Electronic components and digital logic design." },
-    "cyber": { "name": "Cyber Security Fundamentals", "desc": "Threats, defences and secure practices." },
-    "iot": { "name": "Internet of Things and Embedded Systems", "desc": "Connected devices and embedded programming." },
-    "internship": { "name": "Industrial Internship", "desc": "Practical work in a company." },
-    "prediploma": { "name": "Pre-diploma Internship", "desc": "Practical work connected with the diploma project." },
-    "diploma": { "name": "Final attestation", "desc": "Diploma project and its defence." }
+    "pp1": {
+      "name": "Programming Principles I",
+      "desc": "My first programming course, in C++: variables, control flow, functions, arrays and strings, and basic problem solving."
+    },
+    "calc1": {
+      "name": "Calculus 1",
+      "desc": "Limits, derivatives and integrals of functions of one variable and their applications."
+    },
+    "linalg": {
+      "name": "Linear Algebra for Engineers",
+      "desc": "Matrices, systems of linear equations, vector spaces and eigenvalues — the mathematical base of machine learning."
+    },
+    "ict": {
+      "name": "Information and Communication Technologies",
+      "desc": "An overview of computer systems, networks, the internet, data and the basics of information security."
+    },
+    "english": {
+      "name": "Foreign language: English (Upper-intermediate, B2)"
+    },
+    "sociopolitical": {
+      "name": "Socio-political knowledge (political science, sociology, cultural studies, psychology)"
+    },
+    "pp2": {
+      "name": "Programming Principles II",
+      "desc": "Programming in Python: data structures in practice, modules, files, the basics of objects and small applications."
+    },
+    "calc2": {
+      "name": "Calculus 2",
+      "desc": "Series, functions of several variables, partial derivatives and multiple integrals."
+    },
+    "discrete": {
+      "name": "Discrete Structures",
+      "desc": "Logic, sets, relations, combinatorics, graphs and proofs used in computer science."
+    },
+    "history": {
+      "name": "History of Kazakhstan"
+    },
+    "algo": {
+      "name": "Algorithms and Data Structures",
+      "desc": "Complexity analysis, sorting and searching, trees, heaps, hash tables and graph algorithms — later useful in my internship, where I worked with binary search trees."
+    },
+    "db": {
+      "name": "Databases",
+      "desc": "The relational model, SQL, ER modelling, normalization and transactions, with PostgreSQL."
+    },
+    "stats": {
+      "name": "Statistics",
+      "desc": "Descriptive statistics, probability distributions, estimation and hypothesis testing."
+    },
+    "physics": {
+      "name": "Physics I",
+      "desc": "Mechanics and the basics of physical modelling."
+    },
+    "kazakh": {
+      "name": "General Kazakh Language 1 (A1) and 2 (A2)"
+    },
+    "pe": {
+      "name": "Physical education"
+    },
+    "introml": {
+      "name": "Introduction to Machine Learning",
+      "desc": "Supervised learning, regression and classification, model evaluation and cross-validation."
+    },
+    "oop": {
+      "name": "Object-Oriented Programming and Design",
+      "desc": "Classes, inheritance, interfaces, design patterns and UML, in Java."
+    },
+    "os": {
+      "name": "Operating Systems and System Programming",
+      "desc": "Processes and threads, scheduling, memory management, file systems and system calls on Linux."
+    },
+    "webdev": {
+      "name": "Web Development",
+      "desc": "Front-end and back-end development, REST APIs and authentication."
+    },
+    "se": {
+      "name": "Software Engineering",
+      "desc": "Requirements, design, testing and the software process — this website is part of the course."
+    },
+    "ml": {
+      "name": "Machine Learning",
+      "desc": "A deeper look at machine-learning models and methods."
+    },
+    "arch": {
+      "name": "Computer Architecture",
+      "desc": "How processors, memory and instruction sets work."
+    },
+    "diffeq": {
+      "name": "Differential Equations",
+      "desc": "Ordinary differential equations and methods for solving them."
+    },
+    "ee": {
+      "name": "Foundations of Electrical Engineering I",
+      "desc": "Electric circuits and their basic laws."
+    },
+    "philosophy": {
+      "name": "Philosophy"
+    },
+    "networks": {
+      "name": "IT Infrastructure and Computer Networks",
+      "desc": "Network models, protocols and IT infrastructure."
+    },
+    "electronics": {
+      "name": "Electronics and Digital Design",
+      "desc": "Electronic components and digital logic design."
+    },
+    "cyber": {
+      "name": "Cyber Security Fundamentals",
+      "desc": "Threats, defences and secure practices."
+    },
+    "iot": {
+      "name": "Internet of Things and Embedded Systems",
+      "desc": "Connected devices and embedded programming."
+    },
+    "internship": {
+      "name": "Industrial Internship",
+      "desc": "Practical work in a company."
+    },
+    "prediploma": {
+      "name": "Pre-diploma Internship",
+      "desc": "Practical work connected with the diploma project."
+    },
+    "diploma": {
+      "name": "Final attestation",
+      "desc": "Diploma project and its defence."
+    }
   },
   "projects": {
     "kicker": "§02",
@@ -163,7 +319,11 @@
         "Won the Bastau Hackathon with a C++ 3D visualization project, which led to the internship offer.",
         "Implemented binary-search-tree traversal methods to trace transaction records from a selected company node and find a path between companies.",
         "Optimized C++ visualization code for performance and applied peer-review feedback from the engineering team."
-      ]
+      ],
+      "stack": {
+        "bst": "Data structures (BST)",
+        "viz3d": "3D visualization"
+      }
     },
     "projectsTitle": "Projects",
     "stackLabel": "Technologies",
@@ -211,14 +371,37 @@
     "intro": "Competitions, clubs, hobbies and the skills I use.",
     "achievementsTitle": "Achievements and participation",
     "achievements": {
-      "hackathon": { "title": "Bastau Hackathon — winner", "meta": "University years", "text": "A C++ 3D visualization project; the win led to an internship at Bastau." },
-      "kbtuopen": { "title": "KBTU OPEN 2026 — participant", "meta": "Spring and autumn 2026", "text": "An ICPC-style competitive programming contest; I took part in both rounds." },
-      "olympiad": { "title": "City English olympiad — participant", "meta": "School years", "text": "Held at Haileybury Almaty." },
-      "robotics": { "title": "Robotics summer camp", "meta": "School years", "text": "Built robots and programmed them with Arduino." },
-      "alliance": { "title": "French at Alliance Française", "meta": "Ongoing", "text": "Course completion certificates for every level up to B1." }
+      "hackathon": {
+        "title": "Bastau Hackathon — winner",
+        "meta": "University years",
+        "text": "A C++ 3D visualization project; the win led to an internship at Bastau."
+      },
+      "kbtuopen": {
+        "title": "KBTU OPEN 2026 — participant",
+        "meta": "Spring and autumn 2026",
+        "text": "An ICPC-style competitive programming contest; I took part in both rounds."
+      },
+      "olympiad": {
+        "title": "City English olympiad — participant",
+        "meta": "School years",
+        "text": "Held at Haileybury Almaty."
+      },
+      "robotics": {
+        "title": "Robotics summer camp",
+        "meta": "School years",
+        "text": "Built robots and programmed them with Arduino."
+      },
+      "alliance": {
+        "title": "French at Alliance Française",
+        "meta": "Ongoing",
+        "text": "Course completion certificates for every level up to B1."
+      }
     },
     "clubTitle": "Extracurricular",
-    "club": { "name": "Mountain Kings", "text": "A hiking club — trips to the mountains around Almaty." },
+    "club": {
+      "name": "Mountain Kings",
+      "text": "A hiking club — trips to the mountains around Almaty."
+    },
     "hobbiesTitle": "Hobbies",
     "hobbies": {
       "gym": "Gym",
@@ -245,9 +428,21 @@
     "intro": "Every step is a move down the loss curve toward the goal.",
     "curveLabel": "Gradient descent toward my goals",
     "steps": {
-      "now": { "label": "now", "title": "Finish the Bachelor's degree", "text": "Complete Computer Systems and Software at KBTU (expected 2028) and keep building machine-learning projects such as SignText." },
-      "next": { "label": "next", "title": "Master's degree in France", "text": "Continue my studies in France; that is why I learn French at Alliance Française." },
-      "goal": { "label": "goal", "title": "ML Engineer or Data Scientist", "text": "Work on real machine-learning and data problems as an ML engineer or data scientist." }
+      "now": {
+        "label": "now",
+        "title": "Finish the Bachelor's degree",
+        "text": "Complete Computer Systems and Software at KBTU (expected 2028) and keep building machine-learning projects such as SignText."
+      },
+      "next": {
+        "label": "next",
+        "title": "Master's degree in France",
+        "text": "Continue my studies in France; that is why I learn French at Alliance Française."
+      },
+      "goal": {
+        "label": "goal",
+        "title": "ML Engineer or Data Scientist",
+        "text": "Work on real machine-learning and data problems as an ML engineer or data scientist."
+      }
     }
   },
   "contact": {
@@ -290,12 +485,30 @@
     "title": "Privacy statement",
     "updated": "Last updated: 5 December 2026",
     "sections": {
-      "who": { "title": "Who is responsible", "text": "This website is run by Miroslav Sklyar, a student at KBTU, as a personal site and a course project." },
-      "collect": { "title": "What is collected", "text": "Only what you send through the contact form: your name, e-mail address, message, the language of the page and the time of sending. To limit spam, a one-way hash of your IP address is stored instead of the address itself." },
-      "purpose": { "title": "Why", "text": "Only to read and answer your message. The data is not sold, shared or used for advertising." },
-      "storage": { "title": "Where and how long", "text": "Messages are stored in a database on the InfinityFree hosting account of this site and kept only as long as needed to reply. You can ask for your message to be deleted at any time." },
-      "local": { "title": "Cookies and local storage", "text": "The site itself sets no cookies and uses no analytics or trackers. Your chosen language and colour theme are saved in your browser's local storage and never leave your device. The hosting provider may set a technical cookie as part of its protection against bots." },
-      "rights": { "title": "Your choices", "text": "You can use the whole site without sending any data. To have a message deleted, write to me through the contact page." }
+      "who": {
+        "title": "Who is responsible",
+        "text": "This website is run by Miroslav Sklyar, a student at KBTU, as a personal site and a course project."
+      },
+      "collect": {
+        "title": "What is collected",
+        "text": "Only what you send through the contact form: your name, e-mail address, message, the language of the page and the time of sending. To limit spam, a one-way hash of your IP address is stored instead of the address itself."
+      },
+      "purpose": {
+        "title": "Why",
+        "text": "Only to read and answer your message. The data is not sold, shared or used for advertising."
+      },
+      "storage": {
+        "title": "Where and how long",
+        "text": "Messages are stored in a database on the InfinityFree hosting account of this site and kept only as long as needed to reply. You can ask for your message to be deleted at any time."
+      },
+      "local": {
+        "title": "Cookies and local storage",
+        "text": "The site itself sets no cookies and uses no analytics or trackers. Your chosen language and colour theme are saved in your browser's local storage and never leave your device. The hosting provider may set a technical cookie as part of its protection against bots."
+      },
+      "rights": {
+        "title": "Your choices",
+        "text": "You can use the whole site without sending any data. To have a message deleted, write to me through the contact page."
+      }
     }
   },
   "notFound": {

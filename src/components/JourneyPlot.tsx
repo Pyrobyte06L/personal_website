@@ -1,4 +1,4 @@
-import { JOURNEY } from '../data/timeline';
+import { JOURNEY, type JourneyPoint } from '../data/timeline';
 import { useI18n } from '../i18n/I18nProvider';
 
 const VB_W = 800;
@@ -25,7 +25,7 @@ function curve(from: number, to: number, steps = 60): string {
 }
 
 const NOW = JOURNEY.find((p) => p.id === 'now')!.t;
-const LABEL_POS: Record<string, { dx: number; dy: number; anchor: 'start' | 'end' | 'middle' }> = {
+const LABEL_POS: Record<JourneyPoint['id'], { dx: number; dy: number; anchor: 'start' | 'end' | 'middle' }> = {
   school: { dx: 10, dy: 26, anchor: 'start' },
   kbtu: { dx: -8, dy: -14, anchor: 'end' },
   internship: { dx: -8, dy: -14, anchor: 'end' },

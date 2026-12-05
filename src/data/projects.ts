@@ -7,7 +7,7 @@ export interface Project {
   /** Repository URL; null → the GitHub profile is linked instead */
   repo: string | null;
   /** Related course id from data/subjects.ts */
-  course?: string;
+  course?: 'webdev' | 'introml' | 'oop';
   /** Shape of the decorative loss curve (purely visual) */
   curve: number;
 }
@@ -50,6 +50,8 @@ export const PROJECTS: Project[] = [
   },
 ];
 
+/** Technology names only; descriptive phrases live in the locale files (review R-08). */
 export const INTERNSHIP = {
-  stack: ['C++', 'Data structures (BST)', '3D visualization'],
+  stack: ['C++'],
+  stackKeys: ['bst', 'viz3d'] as const,
 };

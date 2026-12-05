@@ -7,5 +7,7 @@ export default defineConfig({
     target: 'es2020',
     sourcemap: false,
     assetsDir: 'assets',
+    // Never inline font files as data: URLs — the CSP allows fonts only from 'self' (review R-05).
+    assetsInlineLimit: (file: string) => (/\.woff2?$/.test(file) ? false : undefined),
   },
 });

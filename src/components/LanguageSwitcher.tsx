@@ -4,11 +4,20 @@ import { Link, useRouter } from '../router/Router';
 import { switchLangPath } from '../router/routes';
 
 /** Four language links; each keeps the current page and changes only the URL prefix (FR-02, AC-01). */
-export function LanguageSwitcher({ variant = 'compact', onNavigate }: { variant?: 'compact' | 'full'; onNavigate?: () => void }) {
+export function LanguageSwitcher({
+  variant = 'compact',
+  onNavigate,
+  label,
+}: {
+  variant?: 'compact' | 'full';
+  onNavigate?: () => void;
+  /** distinct landmark name when the switcher appears twice on a page (review R-09) */
+  label?: string;
+}) {
   const { lang, t } = useI18n();
   const { path } = useRouter();
   return (
-    <nav aria-label={t('common.language')} className={`lang-switch lang-switch--${variant}`}>
+    <nav aria-label={label ?? t('common.language')} className={`lang-switch lang-switch--${variant}`}>
       <ul>
         {LANGS.map((code) => {
           const info = LANG_INFO[code];
@@ -20,7 +29,7 @@ export function LanguageSwitcher({ variant = 'compact', onNavigate }: { variant?
                 hrefLang={code}
                 lang={code}
                 aria-current={current ? 'true' : undefined}
-                aria-label={variant === 'compact' ? info.native : undefined}
+                aria-label={variant === 'compact' ? `${info.short} — ${info.native}` : undefined}
                 title={info.native}
                 className={current ? 'is-current' : undefined}
                 onClick={onNavigate}

@@ -19,7 +19,7 @@ export function Footer() {
           <li><ExternalLink href={SITE.linkedin}>LinkedIn</ExternalLink></li>
           <li><Link to={pathFor(lang, 'privacy')}>{t('common.footer.privacy')}</Link></li>
         </ul>
-        <LanguageSwitcher />
+        <LanguageSwitcher label={t('common.languageFooter')} />
       </div>
     </footer>
   );
