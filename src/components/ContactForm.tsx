@@ -7,6 +7,9 @@ type Status = 'idle' | 'sending' | 'success' | 'error';
 
 const LIMITS = { nameMin: 2, nameMax: 80, emailMax: 120, messageMin: 10, messageMax: 2000 };
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+const KNOWN_CODES = new Set(['name_required', 'name_length', 'email_required', 'email_invalid', 'message_required', 'message_length']);
+/** Length in Unicode code points, like PHP mb_strlen (review R-12). */
+const len = (s: string) => [...s].length;
 
 /** Same rules as the server (api/contact.php); the server stays authoritative. */
 export function validate(values: Record<Field, string>): Errors {
@@ -15,11 +18,11 @@ export function validate(values: Record<Field, string>): Errors {
   const email = values.email.trim();
   const message = values.message.trim();
   if (!name) errors.name = 'name_required';
-  else if (name.length < LIMITS.nameMin || name.length > LIMITS.nameMax) errors.name = 'name_length';
+  else if (len(name) < LIMITS.nameMin || len(name) > LIMITS.nameMax) errors.name = 'name_length';
   if (!email) errors.email = 'email_required';
-  else if (email.length > LIMITS.emailMax || !EMAIL_RE.test(email)) errors.email = 'email_invalid';
+  else if (len(email) > LIMITS.emailMax || !EMAIL_RE.test(email)) errors.email = 'email_invalid';
   if (!message) errors.message = 'message_required';
-  else if (message.length < LIMITS.messageMin || message.length > LIMITS.messageMax) errors.message = 'message_length';
+  else if (len(message) < LIMITS.messageMin || len(message) > LIMITS.messageMax) errors.message = 'message_length';
   return errors;
 }
 
@@ -38,17 +41,22 @@ export function ContactForm() {
     if (errors[field]) setErrors((e) => ({ ...e, [field]: undefined }));
   };
 
+  const showErrors = (found: Errors) => {
+    setErrors(found);
+    setStatus('error');
+    setStatusCode('summary');
+    const firstInvalid = (['name', 'email', 'message'] as Field[]).find((f) => found[f]);
+    if (firstInvalid) formRef.current?.querySelector<HTMLElement>(`[name="${firstInvalid}"]`)?.focus();
+  };
+
   const onSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const found = validate(values);
-    setErrors(found);
-    const firstInvalid = (Object.keys(found) as Field[])[0];
-    if (firstInvalid) {
-      setStatus('error');
-      setStatusCode('summary');
-      formRef.current?.querySelector<HTMLElement>(`[name="${firstInvalid}"]`)?.focus();
+    if (Object.keys(found).length > 0) {
+      showErrors(found);
       return; // AC-06: no request is sent
     }
+    setErrors({});
 
     setStatus('sending');
     const controller = new AbortController();
@@ -62,7 +70,7 @@ export function ContactForm() {
           email: values.email.trim(),
           message: values.message.trim(),
           lang,
-          website: honeypot.current?.value ?? '',
+          hp_company: honeypot.current?.value ?? '',
         }),
         signal: controller.signal,
       });
@@ -72,9 +80,17 @@ export function ContactForm() {
         setStatusCode('success');
         setValues({ name: '', email: '', message: '' }); // AC-07
       } else if (response.status === 422 && data.errors) {
-        setErrors(data.errors);
-        setStatus('error');
-        setStatusCode('summary');
+        // Only known codes are shown; focus moves to the first invalid field like on the client (review R-12).
+        const known: Errors = {};
+        for (const f of ['name', 'email', 'message'] as Field[]) {
+          const code = data.errors[f];
+          if (code && KNOWN_CODES.has(code)) known[f] = code;
+        }
+        if (Object.keys(known).length > 0) showErrors(known);
+        else {
+          setStatus('error');
+          setStatusCode('server');
+        }
       } else {
         setStatus('error');
         setStatusCode(response.status === 429 ? 'rate_limited' : 'server');
@@ -125,14 +141,15 @@ export function ContactForm() {
         </label>
         <textarea rows={6} maxLength={LIMITS.messageMax} {...fieldProps('message')} onChange={(e) => update('message', e.target.value)} />
         <p className="field__counter mono" aria-hidden="true">
-          {t('contact.form.counter', { n: values.message.length, max: LIMITS.messageMax })}
+          {t('contact.form.counter', { n: len(values.message), max: LIMITS.messageMax })}
         </p>
         {errorText('message')}
       </div>
-      {/* Honeypot: hidden from people, bots tend to fill it in. */}
+      {/* Honeypot: hidden from people, bots tend to fill it in. The name is chosen so that
+          browser autofill does not recognise it (review R-13). */}
       <div className="hp" aria-hidden="true">
-        <label htmlFor="cf-website">{t('contact.form.honeypot')}</label>
-        <input ref={honeypot} id="cf-website" name="website" type="text" tabIndex={-1} autoComplete="off" />
+        <label htmlFor="cf-hp">{t('contact.form.honeypot')}</label>
+        <input ref={honeypot} id="cf-hp" name="hp_company" type="text" tabIndex={-1} autoComplete="off" data-lpignore="true" data-1p-ignore />
       </div>
       <div className="form__actions">
         <button type="submit" className="btn btn--solid" disabled={status === 'sending'}>

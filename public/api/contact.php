@@ -13,6 +13,8 @@
  */
 declare(strict_types=1);
 
+ini_set('display_errors', '0'); // never leak warnings or paths into the JSON response (review R-06)
+
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 header('X-Content-Type-Options: nosniff');
@@ -52,8 +54,15 @@ if (!is_array($data)) {
     respond(400, ['ok' => false, 'error' => 'bad_request']);
 }
 
+// Every field must be a string (arrays/objects are rejected, review R-06)
+foreach (['name', 'email', 'message', 'lang', 'hp_company'] as $field) {
+    if (isset($data[$field]) && !is_string($data[$field])) {
+        respond(400, ['ok' => false, 'error' => 'bad_request']);
+    }
+}
+
 // 3. Honeypot: bots fill hidden fields. Pretend success, store nothing.
-if (trim((string)($data['website'] ?? '')) !== '') {
+if (trim((string)($data['hp_company'] ?? '')) !== '') {
     respond(201, ['ok' => true]);
 }
 
@@ -92,6 +101,10 @@ if (!is_file($configFile)) {
     respond(503, ['ok' => false, 'error' => 'server']);
 }
 $config = require $configFile;
+if (!is_array($config) || str_starts_with((string)($config['ip_salt'] ?? ''), 'CHANGE_ME')) {
+    error_log('contact.php: config.php is invalid or still contains placeholders');
+    respond(503, ['ok' => false, 'error' => 'server']);
+}
 
 try {
     $dsn = $config['dsn'] ?? sprintf('mysql:host=%s;dbname=%s;charset=utf8mb4', $config['db_host'], $config['db_name']);
