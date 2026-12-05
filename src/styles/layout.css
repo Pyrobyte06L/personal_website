@@ -118,7 +118,7 @@
 
 .lang-switch a.is-current {
   background: var(--gold);
-  color: var(--bg);
+  color: var(--on-gold);
 }
 
 .lang-switch--full ul {

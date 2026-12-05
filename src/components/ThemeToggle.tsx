@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useI18n } from '../i18n/I18nProvider';
 import { writeStorage } from '../lib/storage';
 import { IconMoon, IconSun } from './Icons';
@@ -14,8 +14,15 @@ export function ThemeToggle({ withLabel = false }: { withLabel?: boolean }) {
   const { t } = useI18n();
   const [theme, setTheme] = useState<Theme>(currentTheme);
 
+  // Several toggles can be on screen (header + mobile menu): keep them in sync (review R-07).
+  useEffect(() => {
+    const sync = () => setTheme(currentTheme());
+    window.addEventListener('themechange', sync);
+    return () => window.removeEventListener('themechange', sync);
+  }, []);
+
   const toggle = () => {
-    const next: Theme = theme === 'dark' ? 'light' : 'dark';
+    const next: Theme = currentTheme() === 'dark' ? 'light' : 'dark'; // read the DOM, not possibly stale state
     document.documentElement.setAttribute('data-theme', next);
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', next === 'dark' ? '#0b1020' : '#f6f2e9');
     writeStorage('theme', next);

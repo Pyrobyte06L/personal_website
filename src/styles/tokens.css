@@ -9,6 +9,7 @@
   --gold: #d9a94e;
   --gold-text: #e2b665;
   --gold-soft: rgba(217, 169, 78, 0.14);
+  --on-gold: #0b1020; /* text on gold: 8.8:1 */
   --line: rgba(217, 169, 78, 0.2);
   --border: #252e52;
   --grid: rgba(255, 255, 255, 0.035);
@@ -33,6 +34,7 @@
   --gold: #b8862b;
   --gold-text: #7f5a12;
   --gold-soft: rgba(184, 134, 43, 0.12);
+  --on-gold: #0b1020; /* text on gold: 5.8:1 (R-02: --bg on gold was only 2.9:1) */
   --line: rgba(127, 90, 18, 0.28);
   --border: #dcd4c2;
   --grid: rgba(27, 32, 53, 0.05);

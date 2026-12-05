@@ -131,7 +131,7 @@
 
 .btn--solid {
   background: var(--gold);
-  color: #0b1020;
+  color: var(--on-gold);
 }
 
 .btn--solid:hover {
@@ -231,7 +231,7 @@
 
 .tabs__tab[aria-selected='true'] {
   background: var(--gold);
-  color: #0b1020;
+  color: var(--on-gold);
 }
 
 .tabs__count {
