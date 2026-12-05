@@ -1,0 +1,243 @@
+.container {
+  width: 100%;
+  max-width: calc(var(--max) + 2 * var(--pad));
+  margin: 0 auto;
+  padding: 0 var(--pad) 72px;
+}
+
+.container--narrow {
+  max-width: calc(760px + 2 * var(--pad));
+}
+
+.page-enter {
+  animation: page-in 0.5s var(--ease) both;
+}
+
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  border-bottom: 1px solid var(--border);
+}
+
+.site-header__inner {
+  max-width: calc(var(--max) + 2 * var(--pad));
+  margin: 0 auto;
+  padding: 14px var(--pad);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.logo {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  color: var(--fg);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.logo__dot {
+  color: var(--gold);
+}
+
+.main-nav {
+  margin: 0 auto;
+}
+
+.main-nav__list {
+  display: flex;
+  gap: 6px;
+}
+
+.main-nav__list a,
+.mobile-menu__list a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--fg-dim);
+  text-decoration: none;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-num {
+  color: var(--gold-text);
+  font-size: 0.75rem;
+}
+
+.main-nav__list a:hover,
+.main-nav__list a[aria-current='page'] {
+  color: var(--fg);
+  background: var(--gold-soft);
+}
+
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.main-nav + .header-tools {
+  margin-left: 0;
+}
+
+.lang-switch ul {
+  display: flex;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 3px;
+}
+
+.lang-switch a {
+  display: block;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--fg-dim);
+  text-decoration: none;
+}
+
+.lang-switch a:hover {
+  color: var(--fg);
+}
+
+.lang-switch a.is-current {
+  background: var(--gold);
+  color: var(--bg);
+}
+
+.lang-switch--full ul {
+  flex-wrap: wrap;
+  gap: 8px;
+  border: 0;
+  padding: 0;
+}
+
+.lang-switch--full a {
+  padding: 8px 16px;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  border: 1px solid var(--border);
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 40px;
+  height: 40px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: transparent;
+  cursor: pointer;
+  color: var(--fg);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.icon-btn:hover {
+  border-color: var(--gold);
+  background: var(--gold-soft);
+}
+
+.icon-btn--label {
+  padding: 0 16px;
+}
+
+.menu-btn {
+  display: none;
+}
+
+/* ---------- Mobile menu ---------- */
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  top: 69px;
+  z-index: 60;
+  padding: 24px var(--pad) 40px;
+  background: var(--bg);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  animation: page-in 0.3s var(--ease) both;
+}
+
+.mobile-menu__list a {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  color: var(--fg);
+  padding: 8px 0;
+  width: 100%;
+  border-bottom: 1px dashed var(--border);
+  border-radius: 0;
+}
+
+.mobile-menu__list a[aria-current='page'] .nav-label {
+  color: var(--gold-text);
+}
+
+.mobile-menu__label {
+  font-size: 0.8rem;
+  color: var(--fg-dim);
+  margin-bottom: 10px;
+}
+
+.mobile-menu__close {
+  align-self: flex-start;
+}
+
+@media (max-width: 960px) {
+  .main-nav { display: none; }
+  .menu-btn { display: inline-flex; }
+  .header-tools { margin-left: auto; }
+  .main-nav + .header-tools { margin-left: auto; }
+}
+
+@media (max-width: 560px) {
+  .header-tools .lang-switch--compact { display: none; }
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  border-top: 1px solid var(--border);
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+}
+
+.site-footer__inner {
+  max-width: calc(var(--max) + 2 * var(--pad));
+  margin: 0 auto;
+  padding: 28px var(--pad);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 0.875rem;
+}
+
+.site-footer__built {
+  color: var(--fg-dim);
+}
+
+.site-footer__links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}

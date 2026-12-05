@@ -1,0 +1,55 @@
+/** Non-text facts about projects. All descriptions live in the locale files under projects.items.<id>. */
+export interface Project {
+  id: 'studyhub' | 'bank' | 'signtext' | 'university';
+  stack: string[];
+  status: 'completed' | 'inProgress';
+  team: boolean;
+  /** Repository URL; null → the GitHub profile is linked instead */
+  repo: string | null;
+  /** Related course id from data/subjects.ts */
+  course?: string;
+  /** Shape of the decorative loss curve (purely visual) */
+  curve: number;
+}
+
+export const PROJECTS: Project[] = [
+  {
+    id: 'studyhub',
+    stack: ['Angular 17', 'Django REST Framework', 'JWT', 'SQLite / PostgreSQL', 'Postman'],
+    status: 'completed',
+    team: true,
+    repo: null,
+    course: 'webdev',
+    curve: 0.6,
+  },
+  {
+    id: 'bank',
+    stack: ['Python', 'pandas', 'NumPy', 'scikit-learn', 'Seaborn'],
+    status: 'completed',
+    team: false,
+    repo: null,
+    course: 'introml',
+    curve: 0.35,
+  },
+  {
+    id: 'signtext',
+    stack: ['Python', 'OpenCV', 'MediaPipe Tasks', 'PyTorch', 'TorchVision'],
+    status: 'inProgress',
+    team: false,
+    repo: null,
+    curve: 0.8,
+  },
+  {
+    id: 'university',
+    stack: ['Java', 'OOP', 'Design Patterns', 'UML'],
+    status: 'completed',
+    team: true,
+    repo: null,
+    course: 'oop',
+    curve: 0.5,
+  },
+];
+
+export const INTERNSHIP = {
+  stack: ['C++', 'Data structures (BST)', '3D visualization'],
+};
