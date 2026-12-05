@@ -3,7 +3,7 @@ import { useI18n } from '../i18n/I18nProvider';
 import { goldenTiling } from '../lib/golden';
 import { Link } from '../router/Router';
 import { pathFor, type PageId } from '../router/routes';
-import { IconArrowRight } from './Icons';
+import { IconArrowRight, IconMail } from './Icons';
 import { NeuralBackground } from './NeuralBackground';
 
 const W = 1000;
@@ -102,6 +102,9 @@ export function GoldenHero() {
                     onBlur={() => setActive(null)}
                   >
                     <span className="tile__num mono" aria-hidden="true">{tile.n}</span>
+                    {/* The smallest tile is too small for a word in every language: an icon is shown instead
+                        on wide screens, the text stays for screen readers and for the mobile layout. */}
+                    {k === 4 && <IconMail className="tile__icon" />}
                     <span className="tile__title">{t(`home.tiles.${tile.page}.title`)}</span>
                     {k === 0 && (
                       <>

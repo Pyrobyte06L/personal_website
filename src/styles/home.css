@@ -211,6 +211,29 @@
   display: none;
 }
 
+.tile--5 .tile__link {
+  align-items: center;
+  justify-content: center;
+}
+
+.tile__icon {
+  width: 46%;
+  height: 46%;
+  color: var(--gold);
+}
+
+/* Desktop golden layout: the word in the smallest tile is visually hidden (icon shown instead). */
+@media (min-width: 861px) {
+  .tile--5 .tile__title {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+}
+
 /* ---------- Below the hero ---------- */
 .home-below {
   padding-top: 24px;
@@ -280,4 +303,6 @@
   .tile__num, .tile--4 .tile__num, .tile--5 .tile__num { display: inline; font-size: 0.8rem; }
   .tile__sub { font-size: 0.9rem; }
   .tile__loss { width: 90px; }
+  .tile__icon { display: none; }
+  .tile--5 .tile__link { align-items: stretch; justify-content: flex-end; }
 }
