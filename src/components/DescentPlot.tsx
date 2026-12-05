@@ -1,15 +1,13 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useI18n } from '../i18n/I18nProvider';
 import { prefersReducedMotion } from '../lib/motion';
 
 const STEPS = ['now', 'next', 'goal'] as const;
+type Step = (typeof STEPS)[number];
 // Loss curve from the top-left down to the minimum on the right.
 const PATH = 'M 30 40 C 160 40, 210 190, 330 205 S 520 250, 620 262 S 740 268, 770 268';
-const POINTS: Record<(typeof STEPS)[number], [number, number]> = {
-  now: [118, 64],
-  next: [400, 226],
-  goal: [770, 268],
-};
+/** Where each step sits along the curve (fraction of its length). */
+const AT: Record<Step, number> = { now: 0.1, next: 0.5, goal: 1 };
 
 /** "Gradient descent toward my goals": a ball rolls down the loss curve when the figure is visible. */
 export function DescentPlot() {
@@ -17,6 +15,19 @@ export function DescentPlot() {
   const figureRef = useRef<HTMLElement>(null);
   const pathRef = useRef<SVGPathElement>(null);
   const ballRef = useRef<SVGCircleElement>(null);
+  const [points, setPoints] = useState<Record<Step, { x: number; y: number }> | null>(null);
+
+  // Markers are computed from the real curve, so they always lie exactly on it.
+  useLayoutEffect(() => {
+    const path = pathRef.current;
+    if (!path) return;
+    const length = path.getTotalLength();
+    const at = (k: number) => {
+      const p = path.getPointAtLength(length * k);
+      return { x: p.x, y: p.y };
+    };
+    setPoints({ now: at(AT.now), next: at(AT.next), goal: at(AT.goal) });
+  }, []);
 
   useEffect(() => {
     const figure = figureRef.current;
@@ -60,14 +71,20 @@ export function DescentPlot() {
         <text x="30" y="24" className="axis-label">L(θ)</text>
         <line x1="30" y1="292" x2="790" y2="292" className="axis" />
         <path ref={pathRef} d={PATH} className="descent__curve" />
-        {STEPS.map((id) => (
-          <g key={id} className="descent__step">
-            <circle cx={POINTS[id][0]} cy={POINTS[id][1]} r="6" />
-            <text x={POINTS[id][0]} y={POINTS[id][1] - 18} textAnchor={id === 'goal' ? 'end' : 'middle'} className="descent__label">
-              {t(`plans.steps.${id}.label`)}
-            </text>
-          </g>
-        ))}
+        {points &&
+          STEPS.map((id) => (
+            <g key={id} className="descent__step">
+              <circle cx={points[id].x} cy={points[id].y} r="6" />
+              <text
+                x={points[id].x}
+                y={points[id].y - 18}
+                textAnchor={id === 'goal' ? 'end' : 'middle'}
+                className="descent__label"
+              >
+                {t(`plans.steps.${id}.label`)}
+              </text>
+            </g>
+          ))}
         <circle ref={ballRef} r="9" cx="30" cy="40" className="descent__ball" />
       </svg>
       <figcaption className="sr-only">{t('plans.curveLabel')}</figcaption>
