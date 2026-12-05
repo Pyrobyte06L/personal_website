@@ -34,6 +34,19 @@ Evidence attached by the student: `docs/screenshots/iteration1/local-01…05-*.p
 - The 16 acceptance-criteria checks from exchange 01 re-run: 16/16 pass.
 - Screenshots: `docs/screenshots/iteration2/`.
 
+## Follow-up defects found by the student (20:59)
+
+> Так, ну изменения я закомитил, погоди пока с шагом с базой данных, смотри, у меня где график, строка на русском и французском урезается
+
+("I committed the changes. Wait with the database step — look, on the chart the label is cut off in Russian and French.") Evidence: `docs/screenshots/iteration2/local-09…11-*.png`.
+
+| # | Defect | Root cause | Fix |
+|---|---|---|---|
+| D-3 | Axis label "время →" / "temps →" cut at the bottom | The label baseline was placed at y = 320, exactly the bottom edge of the 320-unit viewBox, so letters with descenders (р, p) were clipped. The Kazakh "уақыт" looked fine only by chance | viewBox height 340, label at y = 324, `overflow: visible` on the SVG |
+| D-4 | (noticed by the assistant on the student's Kazakh screenshot) the word "Байланыс" did not fit into the smallest golden tile (~67 px) | Text length differs per language; the smallest Fibonacci square cannot fit any word reliably | On wide screens the smallest tile shows an envelope icon; the word stays visually hidden for screen readers and is shown in the mobile layout |
+
+Verified after the fix: `docs/screenshots/iteration2/plot-ru.png`, `plot-fr.png`, `hero-kk.png`, `m-tiles-kk.png`.
+
 ## Remaining risk
 
 The Kazakh text was translated by the AI and reviewed by the student (Kazakh A2); a native-speaker review is still recommended and is recorded as a known limitation if not obtained.
