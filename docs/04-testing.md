@@ -60,6 +60,12 @@ A-01 … A-13: method/content-type/origin checks, malformed JSON, empty and inva
 | D-08 | PageSpeed Insights, mobile | Performance **97**, Accessibility **100**, Best Practices **92**, SEO **91** | `tests/pagespeed-mobile.png` |
 | D-09 | PageSpeed Insights, desktop | Performance **100**, Accessibility **100**, Best Practices **92**, SEO **91** | `tests/pagespeed-desktop.png` |
 | D-10 | Production build size | JS 108.9 KB gzip, CSS 15 KB gzip (budget 250 KB) | `deploy/03-npm-build-output.png` |
+| D-11 | Kazakh letters on the deployed site (`/kk/education`) | PASS — ә ғ қ ң ө ұ ү і rendered with the self-hosted fonts | `deploy/18-live-kk-education.png` |
+| D-12 | `/robots.txt` served as text after the review fixes | PASS | `deploy/19-live-robots-txt.png` |
+| D-13 | `/en/constructor` (review R-03) shows the 404 page instead of a blank screen | PASS | `deploy/20-live-constructor-404.png` |
+| D-14 | PageSpeed after the review release, mobile | **100 / 100 / 100 / 100** (Performance / Accessibility / Best Practices / SEO) | `tests/pagespeed-mobile-after-review.png` |
+| D-15 | PageSpeed after the review release, desktop | **100 / 100 / 100 / 100** | `tests/pagespeed-desktop-after-review.png` |
+| D-16 | `npm run typecheck` on the student's machine (TypeScript strict) | PASS — no errors | `tests/typecheck-clean.png` |
 
 ### 2.4 Manual user test
 
@@ -101,12 +107,12 @@ A-01 … A-13: method/content-type/origin checks, malformed JSON, empty and inva
 |---|---|---|
 | NFR-01 Responsiveness | T-10, D-06 | PASS |
 | NFR-02 Accessibility | T-11, T-12, T-14, T-18, Lighthouse Accessibility 100 | PASS |
-| NFR-03 Performance | Lighthouse 97 / 100, D-10 | PASS |
+| NFR-03 Performance | Lighthouse 97 → 100 (mobile), 100 (desktop), D-10 | PASS |
 | NFR-04 Privacy | content review (§2 of the privacy document), T-16, IP stored as hash (D-05) | PASS |
 | NFR-05 Security | A-01 … A-12, D-01, D-03 | PASS |
 | NFR-06 Usability | T-01, T-13, manual user test | PASS |
 | NFR-07 Maintainability | locale key-set check (4 files identical), README, AGENTS.md | PASS |
-| NFR-08 Internationalization | T-02, T-03, T-04 | PASS |
+| NFR-08 Internationalization | T-02, T-03, T-04, D-11 | PASS |
 | NFR-09 Compatibility | §2.5 | PARTIAL (Edge / Android not tested) |
 | NFR-10 Dependability | A-12, AC-08, source backed up on GitHub | PASS |
 
@@ -153,4 +159,4 @@ The fixes from `05-agentic-review.md` were followed by a full regression: T-01 �
 - The manual user test was an unscripted exploration by one participant.
 - The Kazakh translation was produced with AI assistance and reviewed by the student (Kazakh A2); no native-speaker review.
 - Titles and `lang` are set by JavaScript at runtime; crawlers that do not execute JavaScript see the default English metadata (design decision D-01).
-- PageSpeed Best Practices 92 / SEO 91 — remaining items are analysed in the agentic code review (`05-agentic-review.md`).
+- After the review release all four PageSpeed categories are 100 on mobile and desktop; the individual audit behind the earlier Best Practices 92 was not isolated, because several fixes (R-04, R-05, R-11) shipped together.

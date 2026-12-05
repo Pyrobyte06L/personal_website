@@ -41,3 +41,5 @@ Document version: 1.0 — 2026-12-05
 - 18/18 end-to-end tests (`docs/tests/e2e_suite.py`) and the 16 acceptance checks of exchange 01 pass again.
 - 15 additional targeted checks for the review fixes pass (prototype URLs → 404, canonical/hreflang/x-default, `noindex` on 404, light-theme pill colour, theme-color, toggle sync, unique landmark names, label in name, `aria-pressed`, `lang="en"` only on official English titles).
 - PHP re-test: array field → 400, honeypot `hp_company` → 201 without storing, valid → 201, placeholder salt → 503.
+- On the student's machine `npm run typecheck` (TypeScript strict) reported no errors (`screenshots/tests/typecheck-clean.png`).
+- Deployed again: `/robots.txt` is plain text, `/en/constructor` shows the 404 page, and PageSpeed rose from 97/100/92/91 (mobile) and 100/100/92/91 (desktop) to **100/100/100/100 on both**. SEO 91 → 100 confirms R-04. Best Practices 92 → 100 happened in the same release as R-05 and R-11, so the single responsible audit was not isolated.
