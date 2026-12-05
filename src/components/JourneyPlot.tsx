@@ -2,7 +2,7 @@ import { JOURNEY } from '../data/timeline';
 import { useI18n } from '../i18n/I18nProvider';
 
 const VB_W = 800;
-const VB_H = 320;
+const VB_H = 340; // extra room below the axis so the axis label (incl. letters like р, p) is not cut off
 const T0 = 2023.85;
 const T1 = 2028.9;
 const X0 = 70;
@@ -43,7 +43,7 @@ export function JourneyPlot() {
         <line x1={X0} y1={Y0} x2={X1 + 10} y2={Y0} className="axis" />
         <line x1={X0} y1={Y0} x2={X0} y2={Y1 - 20} className="axis" />
         <text x={X0 - 12} y={Y1 - 22} className="axis-label" textAnchor="end">f(t)</text>
-        <text x={X1 + 10} y={Y0 + 40} className="axis-label" textAnchor="end">{t('education.plot.axis')} →</text>
+        <text x={X1 + 10} y={Y0 + 44} className="axis-label" textAnchor="end">{t('education.plot.axis')} →</text>
         {[2024, 2025, 2026, 2027, 2028].map((year) => (
           <g key={year}>
             <line x1={x(year)} y1={Y0} x2={x(year)} y2={Y0 + 6} className="axis" />
