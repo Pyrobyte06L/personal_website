@@ -74,7 +74,7 @@ personal_website/
 ## 4. Navigation
 
 - Desktop: horizontal navigation in the header, current page highlighted (`aria-current="page"`).
-- Mobile (< 768 px): menu button opens a full-screen menu; it closes on page selection or Escape; focus stays inside while open.
+- Mobile (≤ 960 px): menu button opens a full-screen menu; it closes on page selection or Escape; focus stays inside while open.
 - Footer on every page: GitHub, LinkedIn, Privacy, language selector.
 - "Skip to content" link is the first focusable element (NFR-02).
 - Every main page is one click away from any other page (NFR-06).

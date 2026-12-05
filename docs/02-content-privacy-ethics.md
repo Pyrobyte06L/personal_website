@@ -22,8 +22,8 @@ All texts exist in four language versions: Kazakh (kk), Russian (ru), English (e
 | C-10 | Plans: master's degree in France, then ML Engineer / Data Scientist | Plans | Owner | Miroslav Sklyar | Own content |
 | C-11 | Contact links: GitHub, LinkedIn, e-mail (revealed on click) | Contact | Owner | Miroslav Sklyar | Own accounts |
 | C-12 | Privacy statement | Privacy | Written for the site | Miroslav Sklyar | Own content |
-| C-13 | Icons | All | Lucide icon set (`lucide-react`) | Lucide contributors | ISC License |
-| C-14 | Fonts | All | Inter, JetBrains Mono via Fontsource (self-hosted, no Google Fonts requests) | Rasmus Andersson; JetBrains | SIL Open Font License 1.1 |
+| C-13 | Icons | All | Hand-drawn SVG icons in `src/components/Icons.tsx` (no brand logos) | Miroslav Sklyar | Own content (MIT with the code) |
+| C-14 | Fonts | All | Inter, Noto Serif, JetBrains Mono via Fontsource (self-hosted, no Google Fonts requests) | Rasmus Andersson; Google (Noto); JetBrains | SIL Open Font License 1.1 |
 | C-15 | Photographs | — | None used | — | — |
 
 No information or photographs about other people are published, so no third-party permission is required.
@@ -57,7 +57,7 @@ No information or photographs about other people are published, so no third-part
 | Risk | Description | Mitigation |
 |---|---|---|
 | Oversharing | A personal site invites more detail than needed (phone, address, photos, exact dates). | Every item classified in §2; phone, address, grades, documents and photos omitted; personal e-mail hidden behind a click; no analytics. |
-| Copyright | Using logos, photos, icons or fonts without permission. | No university/company logos; no photos; icons and fonts only under permissive licenses (ISC, OFL) and listed in the README; all texts written for the site. |
+| Copyright | Using logos, photos, icons or fonts without permission. | No university/company logos; no photos; own icons and fonts only under a permissive license (OFL) and listed in the README; all texts written for the site. |
 | False claims | AI-generated text may invent awards, places, numbers or skills. | Each factual statement checked against the owner's answers and CV; participation is described as participation; projects "in progress" marked as such; team projects marked as team work. |
 | Bias in generated text | AI text can be inflated ("passionate", "expert"), culturally one-sided or uneven between languages. | Neutral, factual tone; same meaning in all four languages; translations reviewed by the owner; Kazakh text not left as raw machine output. |
 | Account security | Loss of GitHub, hosting or e-mail accounts would allow defacement. | Unique strong passwords; 2FA on GitHub and Google account; database password stored only on the server in `config.php` (git-ignored); no passwords in the submission. |

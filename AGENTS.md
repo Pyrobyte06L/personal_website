@@ -54,6 +54,14 @@ php -l public/api/contact.php   # syntax check of the API
 | AC-12 | E-mail not in HTML source until "Show e-mail" is pressed |
 | AC-13 | `/ru/unknown-page` shows a Russian 404 page with links |
 
+## Release checklist
+
+1. `npm run typecheck` — no errors (type checking is a release step, not part of `build`; review R-14).
+2. `npm run build`
+3. `cd dist && zip -r ../site-release.zip . && cd ..` and check the list: `unzip -l site-release.zip | grep -E "htaccess|assets/index"`.
+4. InfinityFree File Manager → `htdocs` → **Upload & Unzip** (never drag folders — see deployment defect DEF-07). `htdocs/api/config.php` must stay untouched.
+5. Open `/assets/index-*.js` directly (must be JavaScript, not HTML), then every language, a deep link with F5 and the contact form.
+
 ## Definition of done for a change
 
 Builds with `npm run build`, no console errors, all four locale files have the same keys, checked on a 375 px and a 1440 px screen, acceptance criteria above still pass.

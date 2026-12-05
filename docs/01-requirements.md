@@ -183,6 +183,8 @@ Changes made after analysing the brief together with the AI assistant:
 - Two more display defects reported by the student were fixed (axis label clipped in ru/fr; word too long for the smallest golden tile).
 - B-07 done: `public/api/contact.php` + MySQL table, verified with 13 automated checks (`docs/tests/api-test-log.md`).
 - Project cards now link to the real repositories provided by the student.
+- Deployment to InfinityFree; one production defect (blank page, incomplete upload) found and fixed (AI exchange 04).
+- Agentic code review by an independent AI agent: 15 findings — 9 accepted, 4 corrected, 1 partially accepted, 1 rejected (`docs/05-agentic-review.md`); robots.txt and sitemap added, light-theme contrast and a routing crash fixed.
 
 **Teacher supervision checkpoints**
 

@@ -1,0 +1,110 @@
+[
+ {
+  "id": "T-01",
+  "name": "Navigation: 6 nav links x 7 pages reach the right page, aria-current set",
+  "result": "PASS",
+  "info": "42/42 ok"
+ },
+ {
+  "id": "T-02",
+  "name": "Language switching: 7 pages x 12 language pairs keep the page and set <html lang>",
+  "result": "PASS",
+  "info": "84/84 ok"
+ },
+ {
+  "id": "T-03",
+  "name": "Localized <title> and meta description on 28 page/language combinations",
+  "result": "PASS",
+  "info": "27 distinct titles"
+ },
+ {
+  "id": "T-04",
+  "name": "Kazakh-specific letters rendered as text on /kk/ (UTF-8)",
+  "result": "PASS",
+  "info": "іғқңүұәө"
+ },
+ {
+  "id": "T-05",
+  "name": "Internal links: every internal href on all pages resolves (no 404 page)",
+  "result": "PASS",
+  "info": "31 links, broken=[]"
+ },
+ {
+  "id": "T-06",
+  "name": "External links open in a new tab with rel=\"noopener noreferrer\" (AC-04)",
+  "result": "PASS",
+  "info": "6 external links"
+ },
+ {
+  "id": "T-07",
+  "name": "Deep link /kk/projects loads directly (SPA rewrite)",
+  "result": "PASS",
+  "info": ""
+ },
+ {
+  "id": "T-08",
+  "name": "Unknown URL shows localized 404 with links (AC-13)",
+  "result": "PASS",
+  "info": ""
+ },
+ {
+  "id": "T-09",
+  "name": "No console errors while visiting all pages",
+  "result": "PASS",
+  "info": "[]"
+ },
+ {
+  "id": "T-10",
+  "name": "Responsive: no horizontal scroll at 360, 768, 1366, 1920 px (kk, fr, 7 pages)",
+  "result": "PASS",
+  "info": "56 checks, failing=[]"
+ },
+ {
+  "id": "T-11",
+  "name": "Keyboard: first Tab = skip link, every focused link/button shows a focus outline (AC-09)",
+  "result": "PASS",
+  "info": "40 tab stops checked"
+ },
+ {
+  "id": "T-12",
+  "name": "ARIA tabs: arrow keys move between portfolio tabs",
+  "result": "PASS",
+  "info": ""
+ },
+ {
+  "id": "T-13",
+  "name": "Mobile menu (375 px): 6 pages + 4 languages, Escape closes and returns focus, language change keeps page (AC-05)",
+  "result": "PASS",
+  "info": "opened=True esc=True url=http://127.0.0.1:4173/kk/plans"
+ },
+ {
+  "id": "T-14",
+  "name": "Reduced motion: final state shown without animation (AC-10)",
+  "result": "PASS",
+  "info": "opacity=1 dashoffset=0px"
+ },
+ {
+  "id": "T-15",
+  "name": "Form validation messages in all 4 languages, no request sent (AC-06)",
+  "result": "PASS",
+  "info": "{\"kk\": \"Электрондық пошта мекенжайын енгізіңіз.\", \"ru\": \"Введите адрес электронной почты.\", \"en\": \"Please enter your e-mail address.\", \"fr\": \"Veuillez"
+ },
+ {
+  "id": "T-16",
+  "name": "E-mail hidden in HTML until \"Show e-mail\" (AC-12)",
+  "result": "PASS",
+  "info": ""
+ },
+ {
+  "id": "T-17",
+  "name": "Privacy link in the footer opens the privacy statement in the current language, 6 sections (AC-11)",
+  "result": "PASS",
+  "info": ""
+ },
+ {
+  "id": "T-18",
+  "name": "Decorative SVG/canvas are aria-hidden; no image without alt text",
+  "result": "PASS",
+  "info": "0 unlabeled"
+ }
+]
