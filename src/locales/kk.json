@@ -1,0 +1,517 @@
+{
+  "_meta": {
+    "status": "Iteration 1 placeholder: English text, to be translated in Iteration 2"
+  },
+  "meta": {
+    "siteName": "Miroslav Sklyar",
+    "pages": {
+      "home": {
+        "title": "Miroslav Sklyar — student, software & ML",
+        "description": "Personal website of Miroslav Sklyar, third-year Computer Systems and Software student at KBTU, moving toward machine learning and data science."
+      },
+      "projects": {
+        "title": "Projects",
+        "description": "Internship at Bastau and projects: KBTU Study Hub, Bank Marketing Classification, SignText and Research University System."
+      },
+      "education": {
+        "title": "Education",
+        "description": "Education of Miroslav Sklyar: KBTU, Computer Systems and Software, Gymnasium No. 4 in Almaty and a learning portfolio."
+      },
+      "activities": {
+        "title": "Activities",
+        "description": "Achievements, extracurricular activities, hobbies and skills of Miroslav Sklyar."
+      },
+      "plans": {
+        "title": "Plans",
+        "description": "Future study and career plans: Master's degree in France, then work as an ML engineer or data scientist."
+      },
+      "contact": {
+        "title": "Contact",
+        "description": "Contact Miroslav Sklyar through a form, GitHub or LinkedIn."
+      },
+      "privacy": {
+        "title": "Privacy",
+        "description": "What data this website collects and why."
+      },
+      "notFound": {
+        "title": "Page not found",
+        "description": "This page does not exist."
+      }
+    }
+  },
+  "common": {
+    "skip": "Skip to content",
+    "navLabel": "Main navigation",
+    "nav": {
+      "home": "home",
+      "projects": "projects",
+      "education": "education",
+      "activities": "activities",
+      "plans": "plans",
+      "contact": "contact",
+      "privacy": "privacy"
+    },
+    "language": "Language",
+    "theme": {
+      "toLight": "Switch to light theme",
+      "toDark": "Switch to dark theme"
+    },
+    "menu": {
+      "open": "Open menu",
+      "close": "Close menu",
+      "title": "Menu",
+      "themeLabel": "Theme"
+    },
+    "footer": {
+      "rights": "© {year} Miroslav Sklyar",
+      "built": "Built with React and TypeScript · hosted on InfinityFree",
+      "privacy": "Privacy"
+    },
+    "newTab": "(opens in a new tab)",
+    "status": {
+      "completed": "Completed",
+      "inProgress": "In progress",
+      "planned": "Planned"
+    },
+    "team": "Team project",
+    "solo": "Individual project"
+  },
+  "home": {
+    "eq": "φ = (1 + √5) / 2 ≈ 1.618",
+    "first": "Miroslav",
+    "last": "Sklyar",
+    "lead": "Third-year Computer Systems and Software student at KBTU. I build web applications and machine-learning prototypes, and I am growing toward ML engineering and data science.",
+    "ctaProjects": "explore projects",
+    "ctaContact": "get in touch",
+    "tiles": {
+      "projects": {
+        "title": "Projects",
+        "sub": "Software engineering intern · 4 projects",
+        "sub2": "Bastau · Study Hub · SignText"
+      },
+      "education": {
+        "title": "Education",
+        "sub": "KBTU · 2024 – 2028"
+      },
+      "activities": {
+        "title": "Activities"
+      },
+      "plans": {
+        "title": "Plans"
+      },
+      "contact": {
+        "title": "Contact"
+      }
+    },
+    "spiralNote": "The layout follows the golden ratio: each square is φ times smaller than the previous one.",
+    "nowTitle": "Right now",
+    "now": [
+      "Third year at KBTU: Software Engineering, Machine Learning and Computer Architecture this semester.",
+      "Developing SignText — real-time hand tracking for sign-language recognition.",
+      "Studying French at Alliance Française to prepare for a Master's degree in France."
+    ],
+    "highlightsTitle": "Highlights",
+    "highlights": {
+      "hackathon": {
+        "title": "Bastau Hackathon winner",
+        "text": "A C++ 3D visualization project that led to an internship offer."
+      },
+      "internship": {
+        "title": "Software Engineer Intern",
+        "text": "Bastau, Almaty · Dec 2025 – Feb 2026."
+      },
+      "kbtu": {
+        "title": "KBTU, 3rd year",
+        "text": "Computer Systems and Software, expected graduation 2028."
+      },
+      "languages": {
+        "title": "Three working languages",
+        "text": "Russian (native), English (C1), French (B1)."
+      }
+    }
+  },
+  "education": {
+    "kicker": "§03",
+    "title": "Education",
+    "intro": "At school I was placed in a chemistry–biology profile class, but technology and computers had interested me since childhood. My goal is to become an experienced software developer and machine-learning engineer, so I chose computing at KBTU.",
+    "kbtu": {
+      "label": "University",
+      "name": "Kazakh-British Technical University (KBTU)",
+      "school": "School of Information Technology and Engineering",
+      "major": "Bachelor's programme: Computer Systems and Software",
+      "years": "2024 – 2028 (expected) · currently 3rd year",
+      "city": "Almaty"
+    },
+    "highschool": {
+      "label": "High school",
+      "name": "Gymnasium No. 4 named after A. S. Pushkin",
+      "profile": "Chemistry–biology profile class",
+      "years": "Graduated in 2024",
+      "city": "Almaty"
+    },
+    "plot": {
+      "title": "f(t) — the journey so far",
+      "caption": "An illustrative learning curve over time, not a measurement.",
+      "axis": "time",
+      "points": {
+        "school": "Graduated from Gymnasium No. 4",
+        "kbtu": "Started at KBTU",
+        "internship": "Internship at Bastau",
+        "now": "Now: 3rd year",
+        "graduation": "Bachelor's degree (expected)"
+      }
+    },
+    "portfolio": {
+      "title": "Learning portfolio",
+      "intro": "Subjects from my curriculum. Grades are intentionally not published.",
+      "tablistLabel": "Filter subjects by status",
+      "general": "General education",
+      "related": "Related project",
+      "terms": {
+        "y1f": "Year 1 · Fall 2024",
+        "y1s": "Year 1 · Spring 2025",
+        "y2f": "Year 2 · Fall 2025",
+        "y2s": "Year 2 · Spring 2026",
+        "y3f": "Year 3 · Fall 2026",
+        "y3s": "Year 3 · Spring 2027",
+        "y4": "Year 4 · 2027 – 2028"
+      },
+      "electives": "Plus elective courses chosen each semester."
+    }
+  },
+  "subjects": {
+    "pp1": {
+      "name": "Programming Principles I",
+      "desc": "My first programming course, in C++: variables, control flow, functions, arrays and strings, and basic problem solving."
+    },
+    "calc1": {
+      "name": "Calculus 1",
+      "desc": "Limits, derivatives and integrals of functions of one variable and their applications."
+    },
+    "linalg": {
+      "name": "Linear Algebra for Engineers",
+      "desc": "Matrices, systems of linear equations, vector spaces and eigenvalues — the mathematical base of machine learning."
+    },
+    "ict": {
+      "name": "Information and Communication Technologies",
+      "desc": "An overview of computer systems, networks, the internet, data and the basics of information security."
+    },
+    "english": {
+      "name": "Foreign language: English (Upper-intermediate, B2)"
+    },
+    "sociopolitical": {
+      "name": "Socio-political knowledge (political science, sociology, cultural studies, psychology)"
+    },
+    "pp2": {
+      "name": "Programming Principles II",
+      "desc": "Programming in Python: data structures in practice, modules, files, the basics of objects and small applications."
+    },
+    "calc2": {
+      "name": "Calculus 2",
+      "desc": "Series, functions of several variables, partial derivatives and multiple integrals."
+    },
+    "discrete": {
+      "name": "Discrete Structures",
+      "desc": "Logic, sets, relations, combinatorics, graphs and proofs used in computer science."
+    },
+    "history": {
+      "name": "History of Kazakhstan"
+    },
+    "algo": {
+      "name": "Algorithms and Data Structures",
+      "desc": "Complexity analysis, sorting and searching, trees, heaps, hash tables and graph algorithms — later useful in my internship, where I worked with binary search trees."
+    },
+    "db": {
+      "name": "Databases",
+      "desc": "The relational model, SQL, ER modelling, normalization and transactions, with PostgreSQL."
+    },
+    "stats": {
+      "name": "Statistics",
+      "desc": "Descriptive statistics, probability distributions, estimation and hypothesis testing."
+    },
+    "physics": {
+      "name": "Physics I",
+      "desc": "Mechanics and the basics of physical modelling."
+    },
+    "kazakh": {
+      "name": "General Kazakh Language 1 (A1) and 2 (A2)"
+    },
+    "pe": {
+      "name": "Physical education"
+    },
+    "introml": {
+      "name": "Introduction to Machine Learning",
+      "desc": "Supervised learning, regression and classification, model evaluation and cross-validation."
+    },
+    "oop": {
+      "name": "Object-Oriented Programming and Design",
+      "desc": "Classes, inheritance, interfaces, design patterns and UML, in Java."
+    },
+    "os": {
+      "name": "Operating Systems and System Programming",
+      "desc": "Processes and threads, scheduling, memory management, file systems and system calls on Linux."
+    },
+    "webdev": {
+      "name": "Web Development",
+      "desc": "Front-end and back-end development, REST APIs and authentication."
+    },
+    "se": {
+      "name": "Software Engineering",
+      "desc": "Requirements, design, testing and the software process — this website is part of the course."
+    },
+    "ml": {
+      "name": "Machine Learning",
+      "desc": "A deeper look at machine-learning models and methods."
+    },
+    "arch": {
+      "name": "Computer Architecture",
+      "desc": "How processors, memory and instruction sets work."
+    },
+    "diffeq": {
+      "name": "Differential Equations",
+      "desc": "Ordinary differential equations and methods for solving them."
+    },
+    "ee": {
+      "name": "Foundations of Electrical Engineering I",
+      "desc": "Electric circuits and their basic laws."
+    },
+    "philosophy": {
+      "name": "Philosophy"
+    },
+    "networks": {
+      "name": "IT Infrastructure and Computer Networks",
+      "desc": "Network models, protocols and IT infrastructure."
+    },
+    "electronics": {
+      "name": "Electronics and Digital Design",
+      "desc": "Electronic components and digital logic design."
+    },
+    "cyber": {
+      "name": "Cyber Security Fundamentals",
+      "desc": "Threats, defences and secure practices."
+    },
+    "iot": {
+      "name": "Internet of Things and Embedded Systems",
+      "desc": "Connected devices and embedded programming."
+    },
+    "internship": {
+      "name": "Industrial Internship",
+      "desc": "Practical work in a company."
+    },
+    "prediploma": {
+      "name": "Pre-diploma Internship",
+      "desc": "Practical work connected with the diploma project."
+    },
+    "diploma": {
+      "name": "Final attestation",
+      "desc": "Diploma project and its defence."
+    }
+  },
+  "projects": {
+    "kicker": "§02",
+    "title": "Projects",
+    "intro": "Things I have built, from a C++ visualization at a company to machine-learning experiments. Team projects are marked as team work.",
+    "experienceTitle": "Experience",
+    "internship": {
+      "role": "Software Engineer Intern",
+      "company": "Bastau · Almaty",
+      "period": "Dec 2025 – Feb 2026",
+      "bullets": [
+        "Won the Bastau Hackathon with a C++ 3D visualization project, which led to the internship offer.",
+        "Implemented binary-search-tree traversal methods to trace transaction records from a selected company node and find a path between companies.",
+        "Optimized C++ visualization code for performance and applied peer-review feedback from the engineering team."
+      ]
+    },
+    "projectsTitle": "Projects",
+    "stackLabel": "Technologies",
+    "course": "Course: {name}",
+    "repoProfile": "GitHub",
+    "items": {
+      "studyhub": {
+        "title": "KBTU Study Hub",
+        "summary": "A learning platform with courses, enrolment, reviews and student guilds.",
+        "bullets": [
+          "Built backend API modules for courses, enrolment, reviews, lesson uploads, and guild membership and messaging, with authentication and role/ownership checks.",
+          "Connected Angular routes and services for registration, login, course catalogue and guild pages to the API.",
+          "Created a Postman collection to test the API flows."
+        ]
+      },
+      "bank": {
+        "title": "Bank Marketing Classification",
+        "summary": "Comparing classifiers that predict whether a client subscribes to a bank deposit.",
+        "bullets": [
+          "Prepared the UCI Bank Marketing data: encoding, outlier filtering, scaling, and excluding call duration because it is unknown before a call.",
+          "Compared Logistic Regression, KNN, class-weighted SVM and a pruned Decision Tree with 5-fold cross-validation; the Decision Tree reached the best mean F1 (0.207 ± 0.073)."
+        ]
+      },
+      "signtext": {
+        "title": "SignText",
+        "summary": "Real-time hand tracking as the first step toward sign-language recognition.",
+        "bullets": [
+          "Webcam pipeline with OpenCV and MediaPipe Tasks: up to two hands (21 landmarks each) and body pose (33 landmarks), live overlays and an FPS counter.",
+          "Normalized landmarks into a 140-value feature vector; a PyTorch classifier and word-output stage are in development."
+        ]
+      },
+      "university": {
+        "title": "Research University System",
+        "summary": "An object-oriented system for students, teachers, managers and researchers.",
+        "bullets": [
+          "Designed UML class and use-case diagrams and contributed to the database and Java OOP logic.",
+          "Used inheritance, interfaces and abstract classes to keep role-specific functions modular: registration, grading, transcripts, research records and journals."
+        ]
+      }
+    }
+  },
+  "activities": {
+    "kicker": "§04",
+    "title": "Activities",
+    "intro": "Competitions, clubs, hobbies and the skills I use.",
+    "achievementsTitle": "Achievements and participation",
+    "achievements": {
+      "hackathon": {
+        "title": "Bastau Hackathon — winner",
+        "meta": "University years",
+        "text": "A C++ 3D visualization project; the win led to an internship at Bastau."
+      },
+      "kbtuopen": {
+        "title": "KBTU OPEN 2026 — participant",
+        "meta": "Spring and autumn 2026",
+        "text": "An ICPC-style competitive programming contest; I took part in both rounds."
+      },
+      "olympiad": {
+        "title": "City English olympiad — participant",
+        "meta": "School years",
+        "text": "Held at Haileybury Almaty."
+      },
+      "robotics": {
+        "title": "Robotics summer camp",
+        "meta": "School years",
+        "text": "Built robots and programmed them with Arduino."
+      },
+      "alliance": {
+        "title": "French at Alliance Française",
+        "meta": "Ongoing",
+        "text": "Course completion certificates for every level up to B1."
+      }
+    },
+    "clubTitle": "Extracurricular",
+    "club": {
+      "name": "Mountain Kings",
+      "text": "A hiking club — trips to the mountains around Almaty."
+    },
+    "hobbiesTitle": "Hobbies",
+    "hobbies": {
+      "gym": "Gym",
+      "boxing": "Boxing",
+      "chess": "Chess",
+      "games": "Video games",
+      "guitar": "Guitar",
+      "mountains": "Hiking and skiing"
+    },
+    "earlier": "Earlier I also did swimming and tennis.",
+    "skillsTitle": "Skills as an embedding space",
+    "skillsIntro": "Related skills sit close to each other. Positions show grouping only, not skill level.",
+    "clusters": {
+      "ml": "ML & vision",
+      "lang": "Programming languages",
+      "web": "Web",
+      "tools": "Tools",
+      "human": "Languages"
+    }
+  },
+  "plans": {
+    "kicker": "§05",
+    "title": "Plans",
+    "intro": "Every step is a move down the loss curve toward the goal.",
+    "curveLabel": "Gradient descent toward my goals",
+    "steps": {
+      "now": {
+        "label": "now",
+        "title": "Finish the Bachelor's degree",
+        "text": "Complete Computer Systems and Software at KBTU (expected 2028) and keep building machine-learning projects such as SignText."
+      },
+      "next": {
+        "label": "next",
+        "title": "Master's degree in France",
+        "text": "Continue my studies in France; that is why I learn French at Alliance Française."
+      },
+      "goal": {
+        "label": "goal",
+        "title": "ML Engineer or Data Scientist",
+        "text": "Work on real machine-learning and data problems as an ML engineer or data scientist."
+      }
+    }
+  },
+  "contact": {
+    "kicker": "§06",
+    "title": "Contact",
+    "intro": "Questions, internship opportunities or study projects — write to me.",
+    "form": {
+      "label": "Contact form",
+      "name": "Name",
+      "email": "E-mail",
+      "message": "Message",
+      "send": "Send message",
+      "sending": "Sending…",
+      "honeypot": "Leave this field empty",
+      "counter": "{n} / {max}",
+      "required": "required"
+    },
+    "errors": {
+      "summary": "Please correct the highlighted fields.",
+      "name_required": "Please enter your name.",
+      "name_length": "The name must be 2–80 characters long.",
+      "email_required": "Please enter your e-mail address.",
+      "email_invalid": "Please enter a valid e-mail address, for example name@example.com.",
+      "message_required": "Please write a message.",
+      "message_length": "The message must be 10–2000 characters long.",
+      "rate_limited": "Too many messages in a short time. Please try again in a few minutes.",
+      "server": "Something went wrong on the server. Your text is still here — please try again later.",
+      "network": "The message could not be sent. Check your connection; your text is still here."
+    },
+    "success": "Thank you! Your message has been sent.",
+    "linksTitle": "Elsewhere",
+    "emailShow": "Show e-mail",
+    "emailCopy": "Copy",
+    "emailCopied": "Copied",
+    "privacyNote": "The form stores your name, e-mail and message only so that I can reply. No trackers, no newsletters.",
+    "privacyLink": "Read the privacy statement"
+  },
+  "privacy": {
+    "kicker": "§",
+    "title": "Privacy statement",
+    "updated": "Last updated: 5 December 2026",
+    "sections": {
+      "who": {
+        "title": "Who is responsible",
+        "text": "This website is run by Miroslav Sklyar, a student at KBTU, as a personal site and a course project."
+      },
+      "collect": {
+        "title": "What is collected",
+        "text": "Only what you send through the contact form: your name, e-mail address, message, the language of the page and the time of sending. To limit spam, a one-way hash of your IP address is stored instead of the address itself."
+      },
+      "purpose": {
+        "title": "Why",
+        "text": "Only to read and answer your message. The data is not sold, shared or used for advertising."
+      },
+      "storage": {
+        "title": "Where and how long",
+        "text": "Messages are stored in a database on the InfinityFree hosting account of this site and kept only as long as needed to reply. You can ask for your message to be deleted at any time."
+      },
+      "local": {
+        "title": "Cookies and local storage",
+        "text": "The site itself sets no cookies and uses no analytics or trackers. Your chosen language and colour theme are saved in your browser's local storage and never leave your device. The hosting provider may set a technical cookie as part of its protection against bots."
+      },
+      "rights": {
+        "title": "Your choices",
+        "text": "You can use the whole site without sending any data. To have a message deleted, write to me through the contact page."
+      }
+    }
+  },
+  "notFound": {
+    "code": "404",
+    "title": "This page does not exist",
+    "text": "The link may be broken or the page was moved. These pages do exist:",
+    "home": "Back to the home page"
+  }
+}
