@@ -1,6 +1,6 @@
 # InfinityFree / Apache configuration for the single-page application
 AddDefaultCharset UTF-8
-AddCharset UTF-8 .html .css .js .json .svg
+AddCharset UTF-8 .html .css .js .json .svg .txt .xml
 Options -Indexes
 
 <IfModule mod_rewrite.c>
@@ -12,25 +12,26 @@ Options -Indexes
   RewriteCond %{HTTP:X-Forwarded-Proto} !https
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-  # 2. SPA fallback: unknown paths (e.g. /kk/projects) are served by index.html.
-  #    Real files, directories and the PHP API are left untouched.
+  # 2. SPA fallback: unknown page paths (e.g. /kk/projects) are served by index.html.
+  #    Real files, directories, the PHP API and missing static files are left alone,
+  #    so a missing /assets/x.js gives a real 404 instead of HTML (review R-04, defect DEF-07).
   RewriteCond %{REQUEST_URI} !^/api/
+  RewriteCond %{REQUEST_URI} !\.(js|css|woff2?|svg|png|jpe?g|ico|txt|xml|json|map)$ [NC]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^ index.html [L]
 </IfModule>
 
 <IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000"
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "DENY"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
   Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
-  # Hashed build assets can be cached for a long time; index.html must stay fresh.
-  <FilesMatch "\.(js|css|woff2?|svg)$">
-    Header set Cache-Control "public, max-age=31536000, immutable"
-  </FilesMatch>
-  <FilesMatch "index\.html$">
+  # Files without a hash in their name may change: short cache (review R-11).
+  # Hashed build files get a long cache from assets/.htaccess.
+  <FilesMatch "\.(html|js|svg|txt|xml)$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
 </IfModule>

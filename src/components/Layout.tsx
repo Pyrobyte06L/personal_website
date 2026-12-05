@@ -33,14 +33,27 @@ export function Layout({ page, children }: { page: PageId; children: ReactNode }
     setMeta('description', t(`meta.pages.${page}.description`));
     writeStorage('lang', lang);
 
-    document.querySelectorAll('link[data-hreflang]').forEach((el) => el.remove());
-    for (const code of LANGS) {
+    // hreflang alternates, x-default and canonical for real pages; 404 pages are not indexed (review R-04).
+    document.querySelectorAll('link[data-seo], meta[data-seo]').forEach((el) => el.remove());
+    const addLink = (rel: string, href: string, hreflang?: string) => {
       const link = document.createElement('link');
-      link.rel = 'alternate';
-      link.hreflang = code;
-      link.href = window.location.origin + switchLangPath(path, code);
-      link.setAttribute('data-hreflang', '');
+      link.rel = rel;
+      link.href = href;
+      if (hreflang) link.hreflang = hreflang;
+      link.setAttribute('data-seo', '');
       document.head.appendChild(link);
+    };
+    if (page === 'notFound') {
+      const robots = document.createElement('meta');
+      robots.name = 'robots';
+      robots.content = 'noindex';
+      robots.setAttribute('data-seo', '');
+      document.head.appendChild(robots);
+    } else {
+      const origin = window.location.origin;
+      addLink('canonical', origin + path);
+      for (const code of LANGS) addLink('alternate', origin + switchLangPath(path, code), code);
+      addLink('alternate', origin + switchLangPath(path, 'en'), 'x-default');
     }
   }, [lang, page, path, t]);
 
