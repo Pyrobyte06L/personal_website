@@ -4,7 +4,8 @@ import { isLang, type Lang } from '../i18n/languages';
 export const NAV_PAGES = ['home', 'projects', 'education', 'activities', 'plans', 'contact'] as const;
 export type PageId = (typeof NAV_PAGES)[number] | 'privacy' | 'notFound';
 
-const SLUGS: Record<string, PageId> = {
+type Slug = 'projects' | 'education' | 'activities' | 'plans' | 'contact' | 'privacy';
+const SLUGS: Record<Slug, PageId> = {
   projects: 'projects',
   education: 'education',
   activities: 'activities',
@@ -12,6 +13,11 @@ const SLUGS: Record<string, PageId> = {
   contact: 'contact',
   privacy: 'privacy',
 };
+
+/** Own-property check: plain objects inherit keys such as "constructor" (review finding R-03). */
+function slugToPage(segment: string): PageId | undefined {
+  return Object.prototype.hasOwnProperty.call(SLUGS, segment) ? SLUGS[segment as Slug] : undefined;
+}
 
 export type ParsedPath =
   | { kind: 'root' }
@@ -22,9 +28,9 @@ export function parsePath(pathname: string): ParsedPath {
   const segments = pathname.split('/').filter(Boolean);
   if (segments.length === 0) return { kind: 'root' };
   const [first, second, ...rest] = segments;
-  if (!isLang(first)) return { kind: 'noLang', firstSegment: first, isKnownPage: first in SLUGS };
+  if (!isLang(first)) return { kind: 'noLang', firstSegment: first, isKnownPage: slugToPage(first) !== undefined };
   if (!second) return { kind: 'page', lang: first, page: 'home' };
-  const page = rest.length === 0 ? SLUGS[second] : undefined;
+  const page = rest.length === 0 ? slugToPage(second) : undefined;
   return { kind: 'page', lang: first, page: page ?? 'notFound' };
 }
 
