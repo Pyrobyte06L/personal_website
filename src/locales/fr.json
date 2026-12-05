@@ -1,517 +1,514 @@
 {
-  "_meta": {
-    "status": "Iteration 1 placeholder: English text, to be translated in Iteration 2"
-  },
   "meta": {
     "siteName": "Miroslav Sklyar",
     "pages": {
       "home": {
-        "title": "Miroslav Sklyar — student, software & ML",
-        "description": "Personal website of Miroslav Sklyar, third-year Computer Systems and Software student at KBTU, moving toward machine learning and data science."
+        "title": "Miroslav Sklyar — étudiant, développement et ML",
+        "description": "Site personnel de Miroslav Sklyar, étudiant en 3e année de « Systèmes informatiques et logiciels » à la KBTU, qui s'oriente vers l'apprentissage automatique et la science des données."
       },
       "projects": {
-        "title": "Projects",
-        "description": "Internship at Bastau and projects: KBTU Study Hub, Bank Marketing Classification, SignText and Research University System."
+        "title": "Projets",
+        "description": "Stage chez Bastau et projets : KBTU Study Hub, Bank Marketing Classification, SignText et Research University System."
       },
       "education": {
-        "title": "Education",
-        "description": "Education of Miroslav Sklyar: KBTU, Computer Systems and Software, Gymnasium No. 4 in Almaty and a learning portfolio."
+        "title": "Formation",
+        "description": "Formation de Miroslav Sklyar : KBTU, Systèmes informatiques et logiciels, gymnase n° 4 d'Almaty et portfolio d'apprentissage."
       },
       "activities": {
-        "title": "Activities",
-        "description": "Achievements, extracurricular activities, hobbies and skills of Miroslav Sklyar."
+        "title": "Activités",
+        "description": "Réussites, activités extrascolaires, loisirs et compétences de Miroslav Sklyar."
       },
       "plans": {
-        "title": "Plans",
-        "description": "Future study and career plans: Master's degree in France, then work as an ML engineer or data scientist."
+        "title": "Projets d'avenir",
+        "description": "Projets d'études et de carrière : un master en France, puis un poste d'ingénieur ML ou de data scientist."
       },
       "contact": {
         "title": "Contact",
-        "description": "Contact Miroslav Sklyar through a form, GitHub or LinkedIn."
+        "description": "Contacter Miroslav Sklyar via un formulaire, GitHub ou LinkedIn."
       },
       "privacy": {
-        "title": "Privacy",
-        "description": "What data this website collects and why."
+        "title": "Confidentialité",
+        "description": "Quelles données ce site collecte et pourquoi."
       },
       "notFound": {
-        "title": "Page not found",
-        "description": "This page does not exist."
+        "title": "Page introuvable",
+        "description": "Cette page n'existe pas."
       }
     }
   },
   "common": {
-    "skip": "Skip to content",
-    "navLabel": "Main navigation",
+    "skip": "Aller au contenu",
+    "navLabel": "Navigation principale",
     "nav": {
-      "home": "home",
-      "projects": "projects",
-      "education": "education",
-      "activities": "activities",
-      "plans": "plans",
+      "home": "accueil",
+      "projects": "projets",
+      "education": "formation",
+      "activities": "activités",
+      "plans": "avenir",
       "contact": "contact",
-      "privacy": "privacy"
+      "privacy": "confidentialité"
     },
-    "language": "Language",
+    "language": "Langue",
     "theme": {
-      "toLight": "Switch to light theme",
-      "toDark": "Switch to dark theme"
+      "toLight": "Passer au thème clair",
+      "toDark": "Passer au thème sombre"
     },
     "menu": {
-      "open": "Open menu",
-      "close": "Close menu",
+      "open": "Ouvrir le menu",
+      "close": "Fermer le menu",
       "title": "Menu",
-      "themeLabel": "Theme"
+      "themeLabel": "Thème"
     },
     "footer": {
       "rights": "© {year} Miroslav Sklyar",
-      "built": "Built with React and TypeScript · hosted on InfinityFree",
-      "privacy": "Privacy"
+      "built": "Réalisé avec React et TypeScript · hébergé sur InfinityFree",
+      "privacy": "Confidentialité"
     },
-    "newTab": "(opens in a new tab)",
+    "newTab": "(s'ouvre dans un nouvel onglet)",
     "status": {
-      "completed": "Completed",
-      "inProgress": "In progress",
-      "planned": "Planned"
+      "completed": "Terminé",
+      "inProgress": "En cours",
+      "planned": "Prévu"
     },
-    "team": "Team project",
-    "solo": "Individual project"
+    "team": "Projet d'équipe",
+    "solo": "Projet individuel"
   },
   "home": {
     "eq": "φ = (1 + √5) / 2 ≈ 1.618",
     "first": "Miroslav",
     "last": "Sklyar",
-    "lead": "Third-year Computer Systems and Software student at KBTU. I build web applications and machine-learning prototypes, and I am growing toward ML engineering and data science.",
-    "ctaProjects": "explore projects",
-    "ctaContact": "get in touch",
+    "lead": "Étudiant en 3e année de « Systèmes informatiques et logiciels » à la KBTU. Je développe des applications web et des prototypes d'apprentissage automatique, et je m'oriente vers l'ingénierie ML et la science des données.",
+    "ctaProjects": "voir les projets",
+    "ctaContact": "me contacter",
     "tiles": {
       "projects": {
-        "title": "Projects",
-        "sub": "Software engineering intern · 4 projects",
+        "title": "Projets",
+        "sub": "Stagiaire ingénieur logiciel · 4 projets",
         "sub2": "Bastau · Study Hub · SignText"
       },
       "education": {
-        "title": "Education",
+        "title": "Formation",
         "sub": "KBTU · 2024 – 2028"
       },
       "activities": {
-        "title": "Activities"
+        "title": "Activités"
       },
       "plans": {
-        "title": "Plans"
+        "title": "Avenir"
       },
       "contact": {
         "title": "Contact"
       }
     },
-    "spiralNote": "The layout follows the golden ratio: each square is φ times smaller than the previous one.",
-    "nowTitle": "Right now",
+    "spiralNote": "La mise en page suit le nombre d'or : chaque carré est φ fois plus petit que le précédent.",
+    "nowTitle": "En ce moment",
     "now": [
-      "Third year at KBTU: Software Engineering, Machine Learning and Computer Architecture this semester.",
-      "Developing SignText — real-time hand tracking for sign-language recognition.",
-      "Studying French at Alliance Française to prepare for a Master's degree in France."
+      "3e année à la KBTU : Software Engineering, Machine Learning et Computer Architecture ce semestre.",
+      "Je développe SignText — le suivi des mains en temps réel pour la reconnaissance de la langue des signes.",
+      "J'apprends le français à l'Alliance Française pour préparer un master en France."
     ],
-    "highlightsTitle": "Highlights",
+    "highlightsTitle": "Points forts",
     "highlights": {
       "hackathon": {
-        "title": "Bastau Hackathon winner",
-        "text": "A C++ 3D visualization project that led to an internship offer."
+        "title": "Lauréat du Bastau Hackathon",
+        "text": "Un projet de visualisation 3D en C++ qui a débouché sur une offre de stage."
       },
       "internship": {
-        "title": "Software Engineer Intern",
-        "text": "Bastau, Almaty · Dec 2025 – Feb 2026."
+        "title": "Stagiaire ingénieur logiciel",
+        "text": "Bastau, Almaty · déc. 2025 – févr. 2026."
       },
       "kbtu": {
-        "title": "KBTU, 3rd year",
-        "text": "Computer Systems and Software, expected graduation 2028."
+        "title": "KBTU, 3e année",
+        "text": "Systèmes informatiques et logiciels, diplôme prévu en 2028."
       },
       "languages": {
-        "title": "Three working languages",
-        "text": "Russian (native), English (C1), French (B1)."
+        "title": "Trois langues de travail",
+        "text": "Russe (langue maternelle), anglais (C1), français (B1)."
       }
     }
   },
   "education": {
     "kicker": "§03",
-    "title": "Education",
-    "intro": "At school I was placed in a chemistry–biology profile class, but technology and computers had interested me since childhood. My goal is to become an experienced software developer and machine-learning engineer, so I chose computing at KBTU.",
+    "title": "Formation",
+    "intro": "Au lycée, j'ai été placé dans une classe à profil chimie-biologie, mais la technique et l'informatique me passionnent depuis l'enfance. Mon objectif est de devenir un développeur expérimenté et un ingénieur en apprentissage automatique ; j'ai donc choisi l'informatique à la KBTU.",
     "kbtu": {
-      "label": "University",
-      "name": "Kazakh-British Technical University (KBTU)",
-      "school": "School of Information Technology and Engineering",
-      "major": "Bachelor's programme: Computer Systems and Software",
-      "years": "2024 – 2028 (expected) · currently 3rd year",
+      "label": "Université",
+      "name": "Université technique kazakhstano-britannique (KBTU)",
+      "school": "École des technologies de l'information et d'ingénierie",
+      "major": "Licence : Systèmes informatiques et logiciels",
+      "years": "2024 – 2028 (prévu) · actuellement en 3e année",
       "city": "Almaty"
     },
     "highschool": {
-      "label": "High school",
-      "name": "Gymnasium No. 4 named after A. S. Pushkin",
-      "profile": "Chemistry–biology profile class",
-      "years": "Graduated in 2024",
+      "label": "Lycée",
+      "name": "Gymnase n° 4 A. S. Pouchkine",
+      "profile": "Classe à profil chimie-biologie",
+      "years": "Diplômé en 2024",
       "city": "Almaty"
     },
     "plot": {
-      "title": "f(t) — the journey so far",
-      "caption": "An illustrative learning curve over time, not a measurement.",
-      "axis": "time",
+      "title": "f(t) — le parcours jusqu'ici",
+      "caption": "Une courbe d'apprentissage illustrative dans le temps, pas une mesure.",
+      "axis": "temps",
       "points": {
-        "school": "Graduated from Gymnasium No. 4",
-        "kbtu": "Started at KBTU",
-        "internship": "Internship at Bastau",
-        "now": "Now: 3rd year",
-        "graduation": "Bachelor's degree (expected)"
+        "school": "Fin d'études au gymnase n° 4",
+        "kbtu": "Entrée à la KBTU",
+        "internship": "Stage chez Bastau",
+        "now": "Aujourd'hui : 3e année",
+        "graduation": "Licence (prévue)"
       }
     },
     "portfolio": {
-      "title": "Learning portfolio",
-      "intro": "Subjects from my curriculum. Grades are intentionally not published.",
-      "tablistLabel": "Filter subjects by status",
-      "general": "General education",
-      "related": "Related project",
+      "title": "Portfolio d'apprentissage",
+      "intro": "Les matières de mon cursus. Les notes ne sont volontairement pas publiées.",
+      "tablistLabel": "Filtrer les matières par statut",
+      "general": "Enseignement général",
+      "related": "Projet associé",
       "terms": {
-        "y1f": "Year 1 · Fall 2024",
-        "y1s": "Year 1 · Spring 2025",
-        "y2f": "Year 2 · Fall 2025",
-        "y2s": "Year 2 · Spring 2026",
-        "y3f": "Year 3 · Fall 2026",
-        "y3s": "Year 3 · Spring 2027",
-        "y4": "Year 4 · 2027 – 2028"
+        "y1f": "1re année · automne 2024",
+        "y1s": "1re année · printemps 2025",
+        "y2f": "2e année · automne 2025",
+        "y2s": "2e année · printemps 2026",
+        "y3f": "3e année · automne 2026",
+        "y3s": "3e année · printemps 2027",
+        "y4": "4e année · 2027 – 2028"
       },
-      "electives": "Plus elective courses chosen each semester."
+      "electives": "Ainsi que des cours optionnels chaque semestre."
     }
   },
   "subjects": {
     "pp1": {
       "name": "Programming Principles I",
-      "desc": "My first programming course, in C++: variables, control flow, functions, arrays and strings, and basic problem solving."
+      "desc": "Mon premier cours de programmation, en C++ : variables, conditions et boucles, fonctions, tableaux et chaînes, résolution de problèmes simples."
     },
     "calc1": {
       "name": "Calculus 1",
-      "desc": "Limits, derivatives and integrals of functions of one variable and their applications."
+      "desc": "Limites, dérivées et intégrales des fonctions d'une variable et leurs applications."
     },
     "linalg": {
       "name": "Linear Algebra for Engineers",
-      "desc": "Matrices, systems of linear equations, vector spaces and eigenvalues — the mathematical base of machine learning."
+      "desc": "Matrices, systèmes d'équations linéaires, espaces vectoriels et valeurs propres — la base mathématique de l'apprentissage automatique."
     },
     "ict": {
-      "name": "Information and Communication Technologies",
-      "desc": "An overview of computer systems, networks, the internet, data and the basics of information security."
+      "name": "Technologies de l'information et de la communication",
+      "desc": "Panorama des systèmes informatiques, des réseaux, d'Internet, des données et des bases de la sécurité de l'information."
     },
     "english": {
-      "name": "Foreign language: English (Upper-intermediate, B2)"
+      "name": "Langue étrangère : anglais (Upper-intermediate, B2)"
     },
     "sociopolitical": {
-      "name": "Socio-political knowledge (political science, sociology, cultural studies, psychology)"
+      "name": "Module de connaissances socio-politiques (science politique, sociologie, études culturelles, psychologie)"
     },
     "pp2": {
       "name": "Programming Principles II",
-      "desc": "Programming in Python: data structures in practice, modules, files, the basics of objects and small applications."
+      "desc": "Programmation en Python : structures de données en pratique, modules, fichiers, bases des objets et petites applications."
     },
     "calc2": {
       "name": "Calculus 2",
-      "desc": "Series, functions of several variables, partial derivatives and multiple integrals."
+      "desc": "Séries, fonctions de plusieurs variables, dérivées partielles et intégrales multiples."
     },
     "discrete": {
       "name": "Discrete Structures",
-      "desc": "Logic, sets, relations, combinatorics, graphs and proofs used in computer science."
+      "desc": "Logique, ensembles, relations, combinatoire, graphes et démonstrations en informatique."
     },
     "history": {
-      "name": "History of Kazakhstan"
+      "name": "Histoire du Kazakhstan"
     },
     "algo": {
       "name": "Algorithms and Data Structures",
-      "desc": "Complexity analysis, sorting and searching, trees, heaps, hash tables and graph algorithms — later useful in my internship, where I worked with binary search trees."
+      "desc": "Analyse de complexité, tri et recherche, arbres, tas, tables de hachage et algorithmes de graphes — utile plus tard pendant mon stage, où j'ai travaillé avec des arbres binaires de recherche."
     },
     "db": {
       "name": "Databases",
-      "desc": "The relational model, SQL, ER modelling, normalization and transactions, with PostgreSQL."
+      "desc": "Modèle relationnel, SQL, modélisation entité-association, normalisation et transactions, avec PostgreSQL."
     },
     "stats": {
       "name": "Statistics",
-      "desc": "Descriptive statistics, probability distributions, estimation and hypothesis testing."
+      "desc": "Statistique descriptive, lois de probabilité, estimation et tests d'hypothèses."
     },
     "physics": {
       "name": "Physics I",
-      "desc": "Mechanics and the basics of physical modelling."
+      "desc": "Mécanique et bases de la modélisation physique."
     },
     "kazakh": {
-      "name": "General Kazakh Language 1 (A1) and 2 (A2)"
+      "name": "Langue kazakhe 1 (A1) et 2 (A2)"
     },
     "pe": {
-      "name": "Physical education"
+      "name": "Éducation physique"
     },
     "introml": {
       "name": "Introduction to Machine Learning",
-      "desc": "Supervised learning, regression and classification, model evaluation and cross-validation."
+      "desc": "Apprentissage supervisé, régression et classification, évaluation des modèles et validation croisée."
     },
     "oop": {
       "name": "Object-Oriented Programming and Design",
-      "desc": "Classes, inheritance, interfaces, design patterns and UML, in Java."
+      "desc": "Classes, héritage, interfaces, patrons de conception et UML, en Java."
     },
     "os": {
       "name": "Operating Systems and System Programming",
-      "desc": "Processes and threads, scheduling, memory management, file systems and system calls on Linux."
+      "desc": "Processus et threads, ordonnancement, gestion de la mémoire, systèmes de fichiers et appels système sous Linux."
     },
     "webdev": {
       "name": "Web Development",
-      "desc": "Front-end and back-end development, REST APIs and authentication."
+      "desc": "Développement front-end et back-end, API REST et authentification."
     },
     "se": {
       "name": "Software Engineering",
-      "desc": "Requirements, design, testing and the software process — this website is part of the course."
+      "desc": "Exigences, conception, tests et processus de développement — ce site fait partie du cours."
     },
     "ml": {
       "name": "Machine Learning",
-      "desc": "A deeper look at machine-learning models and methods."
+      "desc": "Une étude plus approfondie des modèles et méthodes d'apprentissage automatique."
     },
     "arch": {
       "name": "Computer Architecture",
-      "desc": "How processors, memory and instruction sets work."
+      "desc": "Le fonctionnement des processeurs, de la mémoire et des jeux d'instructions."
     },
     "diffeq": {
-      "name": "Differential Equations",
-      "desc": "Ordinary differential equations and methods for solving them."
+      "name": "Équations différentielles",
+      "desc": "Équations différentielles ordinaires et méthodes de résolution."
     },
     "ee": {
       "name": "Foundations of Electrical Engineering I",
-      "desc": "Electric circuits and their basic laws."
+      "desc": "Les circuits électriques et leurs lois fondamentales."
     },
     "philosophy": {
-      "name": "Philosophy"
+      "name": "Philosophie"
     },
     "networks": {
       "name": "IT Infrastructure and Computer Networks",
-      "desc": "Network models, protocols and IT infrastructure."
+      "desc": "Modèles de réseau, protocoles et infrastructure informatique."
     },
     "electronics": {
       "name": "Electronics and Digital Design",
-      "desc": "Electronic components and digital logic design."
+      "desc": "Composants électroniques et conception de logique numérique."
     },
     "cyber": {
       "name": "Cyber Security Fundamentals",
-      "desc": "Threats, defences and secure practices."
+      "desc": "Menaces, moyens de défense et bonnes pratiques de sécurité."
     },
     "iot": {
       "name": "Internet of Things and Embedded Systems",
-      "desc": "Connected devices and embedded programming."
+      "desc": "Objets connectés et programmation embarquée."
     },
     "internship": {
-      "name": "Industrial Internship",
-      "desc": "Practical work in a company."
+      "name": "Stage en entreprise",
+      "desc": "Travail pratique dans une entreprise."
     },
     "prediploma": {
-      "name": "Pre-diploma Internship",
-      "desc": "Practical work connected with the diploma project."
+      "name": "Stage de pré-diplôme",
+      "desc": "Stage lié au projet de fin d'études."
     },
     "diploma": {
-      "name": "Final attestation",
-      "desc": "Diploma project and its defence."
+      "name": "Attestation finale",
+      "desc": "Projet de fin d'études et sa soutenance."
     }
   },
   "projects": {
     "kicker": "§02",
-    "title": "Projects",
-    "intro": "Things I have built, from a C++ visualization at a company to machine-learning experiments. Team projects are marked as team work.",
-    "experienceTitle": "Experience",
+    "title": "Projets",
+    "intro": "Ce que j'ai réalisé, d'une visualisation en C++ en entreprise à des expériences d'apprentissage automatique. Les projets d'équipe sont indiqués comme tels.",
+    "experienceTitle": "Expérience",
     "internship": {
-      "role": "Software Engineer Intern",
+      "role": "Stagiaire ingénieur logiciel (Software Engineer Intern)",
       "company": "Bastau · Almaty",
-      "period": "Dec 2025 – Feb 2026",
+      "period": "déc. 2025 – févr. 2026",
       "bullets": [
-        "Won the Bastau Hackathon with a C++ 3D visualization project, which led to the internship offer.",
-        "Implemented binary-search-tree traversal methods to trace transaction records from a selected company node and find a path between companies.",
-        "Optimized C++ visualization code for performance and applied peer-review feedback from the engineering team."
+        "J'ai remporté le Bastau Hackathon avec un projet de visualisation 3D en C++, ce qui m'a valu une offre de stage.",
+        "J'ai implémenté des méthodes de parcours d'arbre binaire de recherche pour suivre les transactions à partir d'une entreprise sélectionnée et trouver un chemin entre entreprises.",
+        "J'ai optimisé les performances du code de visualisation C++ et intégré les retours de revue de code de l'équipe."
       ]
     },
-    "projectsTitle": "Projects",
+    "projectsTitle": "Projets",
     "stackLabel": "Technologies",
-    "course": "Course: {name}",
+    "course": "Cours : {name}",
     "repoProfile": "GitHub",
     "items": {
       "studyhub": {
         "title": "KBTU Study Hub",
-        "summary": "A learning platform with courses, enrolment, reviews and student guilds.",
+        "summary": "Une plateforme d'apprentissage avec des cours, des inscriptions, des avis et des guildes étudiantes.",
         "bullets": [
-          "Built backend API modules for courses, enrolment, reviews, lesson uploads, and guild membership and messaging, with authentication and role/ownership checks.",
-          "Connected Angular routes and services for registration, login, course catalogue and guild pages to the API.",
-          "Created a Postman collection to test the API flows."
+          "J'ai développé les modules d'API back-end pour les cours, les inscriptions, les avis, le dépôt de leçons, l'adhésion aux guildes et la messagerie, avec authentification et contrôle des rôles et de la propriété.",
+          "J'ai connecté à l'API les routes et services Angular pour l'inscription, la connexion, le catalogue de cours et les pages de guildes.",
+          "J'ai créé une collection Postman pour tester les scénarios de l'API."
         ]
       },
       "bank": {
         "title": "Bank Marketing Classification",
-        "summary": "Comparing classifiers that predict whether a client subscribes to a bank deposit.",
+        "summary": "Comparaison de classifieurs qui prédisent si un client souscrit à un dépôt bancaire.",
         "bullets": [
-          "Prepared the UCI Bank Marketing data: encoding, outlier filtering, scaling, and excluding call duration because it is unknown before a call.",
-          "Compared Logistic Regression, KNN, class-weighted SVM and a pruned Decision Tree with 5-fold cross-validation; the Decision Tree reached the best mean F1 (0.207 ± 0.073)."
+          "J'ai préparé les données UCI Bank Marketing : encodage, filtrage des valeurs aberrantes, mise à l'échelle et exclusion de la durée d'appel, inconnue avant l'appel.",
+          "J'ai comparé régression logistique, KNN, SVM pondéré par classe et arbre de décision élagué en validation croisée à 5 plis ; l'arbre de décision a obtenu le meilleur F1 moyen (0,207 ± 0,073)."
         ]
       },
       "signtext": {
         "title": "SignText",
-        "summary": "Real-time hand tracking as the first step toward sign-language recognition.",
+        "summary": "Le suivi des mains en temps réel, première étape vers la reconnaissance de la langue des signes.",
         "bullets": [
-          "Webcam pipeline with OpenCV and MediaPipe Tasks: up to two hands (21 landmarks each) and body pose (33 landmarks), live overlays and an FPS counter.",
-          "Normalized landmarks into a 140-value feature vector; a PyTorch classifier and word-output stage are in development."
+          "Pipeline webcam avec OpenCV et MediaPipe Tasks : jusqu'à deux mains (21 points chacune) et la pose du corps (33 points), superpositions en direct et compteur d'images par seconde.",
+          "Normalisation des points en un vecteur de 140 caractéristiques ; un classifieur PyTorch et une étape de sortie de mots sont en cours de développement."
         ]
       },
       "university": {
         "title": "Research University System",
-        "summary": "An object-oriented system for students, teachers, managers and researchers.",
+        "summary": "Un système orienté objet pour étudiants, enseignants, gestionnaires et chercheurs.",
         "bullets": [
-          "Designed UML class and use-case diagrams and contributed to the database and Java OOP logic.",
-          "Used inheritance, interfaces and abstract classes to keep role-specific functions modular: registration, grading, transcripts, research records and journals."
+          "J'ai conçu des diagrammes UML de classes et de cas d'utilisation et contribué à la base de données et à la logique orientée objet en Java.",
+          "J'ai utilisé l'héritage, les interfaces et les classes abstraites pour garder modulaires les fonctions de chaque rôle : inscription, notation, relevés, recherche et revues."
         ]
       }
     }
   },
   "activities": {
     "kicker": "§04",
-    "title": "Activities",
-    "intro": "Competitions, clubs, hobbies and the skills I use.",
-    "achievementsTitle": "Achievements and participation",
+    "title": "Activités",
+    "intro": "Compétitions, clubs, loisirs et les compétences que j'utilise.",
+    "achievementsTitle": "Réussites et participations",
     "achievements": {
       "hackathon": {
-        "title": "Bastau Hackathon — winner",
-        "meta": "University years",
-        "text": "A C++ 3D visualization project; the win led to an internship at Bastau."
+        "title": "Bastau Hackathon — lauréat",
+        "meta": "Années universitaires",
+        "text": "Un projet de visualisation 3D en C++ ; la victoire a débouché sur un stage chez Bastau."
       },
       "kbtuopen": {
         "title": "KBTU OPEN 2026 — participant",
-        "meta": "Spring and autumn 2026",
-        "text": "An ICPC-style competitive programming contest; I took part in both rounds."
+        "meta": "Printemps et automne 2026",
+        "text": "Un concours de programmation compétitive au format ICPC ; j'ai participé aux deux sessions."
       },
       "olympiad": {
-        "title": "City English olympiad — participant",
-        "meta": "School years",
-        "text": "Held at Haileybury Almaty."
+        "title": "Olympiade d'anglais de la ville — participant",
+        "meta": "Années de lycée",
+        "text": "Organisée à Haileybury Almaty."
       },
       "robotics": {
-        "title": "Robotics summer camp",
-        "meta": "School years",
-        "text": "Built robots and programmed them with Arduino."
+        "title": "Camp d'été de robotique",
+        "meta": "Années de lycée",
+        "text": "J'ai construit des robots et je les ai programmés avec Arduino."
       },
       "alliance": {
-        "title": "French at Alliance Française",
-        "meta": "Ongoing",
-        "text": "Course completion certificates for every level up to B1."
+        "title": "Le français à l'Alliance Française",
+        "meta": "En cours",
+        "text": "Certificats de fin de cours pour chaque niveau jusqu'au B1."
       }
     },
-    "clubTitle": "Extracurricular",
+    "clubTitle": "Extrascolaire",
     "club": {
       "name": "Mountain Kings",
-      "text": "A hiking club — trips to the mountains around Almaty."
+      "text": "Un club de randonnée — des sorties dans les montagnes autour d'Almaty."
     },
-    "hobbiesTitle": "Hobbies",
+    "hobbiesTitle": "Loisirs",
     "hobbies": {
-      "gym": "Gym",
-      "boxing": "Boxing",
-      "chess": "Chess",
-      "games": "Video games",
-      "guitar": "Guitar",
-      "mountains": "Hiking and skiing"
+      "gym": "Musculation",
+      "boxing": "Boxe",
+      "chess": "Échecs",
+      "games": "Jeux vidéo",
+      "guitar": "Guitare",
+      "mountains": "Randonnée et ski"
     },
-    "earlier": "Earlier I also did swimming and tennis.",
-    "skillsTitle": "Skills as an embedding space",
-    "skillsIntro": "Related skills sit close to each other. Positions show grouping only, not skill level.",
+    "earlier": "Auparavant, j'ai aussi pratiqué la natation et le tennis.",
+    "skillsTitle": "Les compétences comme espace d'embeddings",
+    "skillsIntro": "Les compétences proches sont regroupées. Les positions montrent seulement les groupes, pas le niveau.",
     "clusters": {
-      "ml": "ML & vision",
-      "lang": "Programming languages",
+      "ml": "ML et vision",
+      "lang": "Langages de programmation",
       "web": "Web",
-      "tools": "Tools",
-      "human": "Languages"
+      "tools": "Outils",
+      "human": "Langues"
     }
   },
   "plans": {
     "kicker": "§05",
-    "title": "Plans",
-    "intro": "Every step is a move down the loss curve toward the goal.",
-    "curveLabel": "Gradient descent toward my goals",
+    "title": "Projets d'avenir",
+    "intro": "Chaque étape est un pas vers le bas de la fonction de perte, en direction de l'objectif.",
+    "curveLabel": "Descente de gradient vers mes objectifs",
     "steps": {
       "now": {
-        "label": "now",
-        "title": "Finish the Bachelor's degree",
-        "text": "Complete Computer Systems and Software at KBTU (expected 2028) and keep building machine-learning projects such as SignText."
+        "label": "maintenant",
+        "title": "Terminer la licence",
+        "text": "Achever « Systèmes informatiques et logiciels » à la KBTU (prévu en 2028) et continuer à créer des projets d'apprentissage automatique comme SignText."
       },
       "next": {
-        "label": "next",
-        "title": "Master's degree in France",
-        "text": "Continue my studies in France; that is why I learn French at Alliance Française."
+        "label": "ensuite",
+        "title": "Master en France",
+        "text": "Poursuivre mes études en France ; c'est pourquoi j'apprends le français à l'Alliance Française."
       },
       "goal": {
-        "label": "goal",
-        "title": "ML Engineer or Data Scientist",
-        "text": "Work on real machine-learning and data problems as an ML engineer or data scientist."
+        "label": "objectif",
+        "title": "Ingénieur ML ou data scientist",
+        "text": "Travailler sur de vrais problèmes d'apprentissage automatique et de données en tant qu'ingénieur ML ou data scientist."
       }
     }
   },
   "contact": {
     "kicker": "§06",
     "title": "Contact",
-    "intro": "Questions, internship opportunities or study projects — write to me.",
+    "intro": "Questions, stages ou projets d'études — écrivez-moi.",
     "form": {
-      "label": "Contact form",
-      "name": "Name",
+      "label": "Formulaire de contact",
+      "name": "Nom",
       "email": "E-mail",
       "message": "Message",
-      "send": "Send message",
-      "sending": "Sending…",
-      "honeypot": "Leave this field empty",
+      "send": "Envoyer",
+      "sending": "Envoi…",
+      "honeypot": "Laissez ce champ vide",
       "counter": "{n} / {max}",
-      "required": "required"
+      "required": "obligatoire"
     },
     "errors": {
-      "summary": "Please correct the highlighted fields.",
-      "name_required": "Please enter your name.",
-      "name_length": "The name must be 2–80 characters long.",
-      "email_required": "Please enter your e-mail address.",
-      "email_invalid": "Please enter a valid e-mail address, for example name@example.com.",
-      "message_required": "Please write a message.",
-      "message_length": "The message must be 10–2000 characters long.",
-      "rate_limited": "Too many messages in a short time. Please try again in a few minutes.",
-      "server": "Something went wrong on the server. Your text is still here — please try again later.",
-      "network": "The message could not be sent. Check your connection; your text is still here."
+      "summary": "Veuillez corriger les champs signalés.",
+      "name_required": "Veuillez saisir votre nom.",
+      "name_length": "Le nom doit comporter entre 2 et 80 caractères.",
+      "email_required": "Veuillez saisir votre adresse e-mail.",
+      "email_invalid": "Veuillez saisir une adresse valide, par exemple name@example.com.",
+      "message_required": "Veuillez écrire un message.",
+      "message_length": "Le message doit comporter entre 10 et 2000 caractères.",
+      "rate_limited": "Trop de messages en peu de temps. Réessayez dans quelques minutes.",
+      "server": "Une erreur s'est produite sur le serveur. Votre texte est toujours là — réessayez plus tard.",
+      "network": "Le message n'a pas pu être envoyé. Vérifiez votre connexion ; votre texte est toujours là."
     },
-    "success": "Thank you! Your message has been sent.",
-    "linksTitle": "Elsewhere",
-    "emailShow": "Show e-mail",
-    "emailCopy": "Copy",
-    "emailCopied": "Copied",
-    "privacyNote": "The form stores your name, e-mail and message only so that I can reply. No trackers, no newsletters.",
-    "privacyLink": "Read the privacy statement"
+    "success": "Merci ! Votre message a été envoyé.",
+    "linksTitle": "Ailleurs sur le web",
+    "emailShow": "Afficher l'e-mail",
+    "emailCopy": "Copier",
+    "emailCopied": "Copié",
+    "privacyNote": "Le formulaire enregistre votre nom, votre e-mail et votre message uniquement pour que je puisse répondre. Ni traceurs, ni newsletter.",
+    "privacyLink": "Politique de confidentialité"
   },
   "privacy": {
     "kicker": "§",
-    "title": "Privacy statement",
-    "updated": "Last updated: 5 December 2026",
+    "title": "Politique de confidentialité",
+    "updated": "Dernière mise à jour : 5 décembre 2026",
     "sections": {
       "who": {
-        "title": "Who is responsible",
-        "text": "This website is run by Miroslav Sklyar, a student at KBTU, as a personal site and a course project."
+        "title": "Responsable",
+        "text": "Ce site est géré par Miroslav Sklyar, étudiant à la KBTU, en tant que site personnel et projet de cours."
       },
       "collect": {
-        "title": "What is collected",
-        "text": "Only what you send through the contact form: your name, e-mail address, message, the language of the page and the time of sending. To limit spam, a one-way hash of your IP address is stored instead of the address itself."
+        "title": "Données collectées",
+        "text": "Uniquement ce que vous envoyez via le formulaire de contact : votre nom, votre adresse e-mail, votre message, la langue de la page et l'heure d'envoi. Pour limiter le spam, une empreinte irréversible (hachage) de votre adresse IP est enregistrée à la place de l'adresse elle-même."
       },
       "purpose": {
-        "title": "Why",
-        "text": "Only to read and answer your message. The data is not sold, shared or used for advertising."
+        "title": "Finalité",
+        "text": "Uniquement lire votre message et y répondre. Les données ne sont ni vendues, ni partagées, ni utilisées à des fins publicitaires."
       },
       "storage": {
-        "title": "Where and how long",
-        "text": "Messages are stored in a database on the InfinityFree hosting account of this site and kept only as long as needed to reply. You can ask for your message to be deleted at any time."
+        "title": "Lieu et durée de conservation",
+        "text": "Les messages sont stockés dans une base de données sur l'hébergement InfinityFree de ce site et conservés seulement le temps nécessaire pour répondre. Vous pouvez demander la suppression de votre message à tout moment."
       },
       "local": {
-        "title": "Cookies and local storage",
-        "text": "The site itself sets no cookies and uses no analytics or trackers. Your chosen language and colour theme are saved in your browser's local storage and never leave your device. The hosting provider may set a technical cookie as part of its protection against bots."
+        "title": "Cookies et stockage local",
+        "text": "Le site lui-même ne dépose aucun cookie et n'utilise ni outil d'analyse ni traceur. La langue et le thème choisis sont enregistrés dans le stockage local de votre navigateur et ne quittent pas votre appareil. L'hébergeur peut déposer un cookie technique dans le cadre de sa protection contre les robots."
       },
       "rights": {
-        "title": "Your choices",
-        "text": "You can use the whole site without sending any data. To have a message deleted, write to me through the contact page."
+        "title": "Vos choix",
+        "text": "Vous pouvez utiliser tout le site sans envoyer aucune donnée. Pour faire supprimer un message, écrivez-moi via la page de contact."
       }
     }
   },
   "notFound": {
     "code": "404",
-    "title": "This page does not exist",
-    "text": "The link may be broken or the page was moved. These pages do exist:",
-    "home": "Back to the home page"
+    "title": "Cette page n'existe pas",
+    "text": "Le lien est peut-être erroné ou la page a été déplacée. Ces pages existent bien :",
+    "home": "Retour à l'accueil"
   }
 }
