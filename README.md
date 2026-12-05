@@ -16,7 +16,7 @@ The visual identity is built around the **golden ratio**: the home page is a gol
 - Dark (default) and light themes, remembered in `localStorage`
 - Animations (spiral drawing, scroll reveals, plotted timeline, gradient-descent plot, skill "embedding space") — all disabled with `prefers-reduced-motion`
 - Accessible: skip link, landmarks, keyboard navigation with visible focus, ARIA tabs, focus-trapped mobile menu
-- Contact form with client-side validation and localized messages (server endpoint: Iteration 2)
+- Contact form with client- and server-side validation, localized messages, honeypot and rate limit; messages stored in MySQL
 - E-mail address is revealed only on click (not present in the HTML)
 
 ## Commands
@@ -33,9 +33,15 @@ npm run typecheck  # TypeScript check (optional, not part of build)
 
 ## Deployment (InfinityFree)
 
+One-time database setup:
+1. InfinityFree → MySQL Databases → create database `portfolio`.
+2. phpMyAdmin → SQL → run `server/schema.sql`.
+
+Every release:
 1. `npm run build`
-2. Upload **the contents** of `dist/` (including the hidden `.htaccess`) into `htdocs/` via the InfinityFree File Manager or FTP.
-3. Open https://24b031107.freedev.app and check every language.
+2. Upload **the contents** of `dist/` (including the hidden `.htaccess` files and the `api/` folder) into `htdocs/` via the InfinityFree File Manager or FTP.
+3. First time only: create `htdocs/api/config.php` on the server from `server/config.example.php` and fill in the database values. **Never commit this file.**
+4. Open https://24b031107.freedev.app and check every language and the contact form.
 
 `public/.htaccess` forces HTTPS, rewrites unknown paths to `index.html` (so `/kk/projects` works after reload), sets UTF-8 and security headers.
 
@@ -43,7 +49,8 @@ npm run typecheck  # TypeScript check (optional, not part of build)
 
 ```
 index.html              entry HTML (lang/title updated at runtime)
-public/                 copied as-is into dist/: .htaccess, theme-init.js, favicon.svg
+public/                 copied as-is into dist/: .htaccess, theme-init.js, favicon.svg, api/contact.php
+server/                 schema.sql and config template (not deployed)
 src/
   main.tsx, App.tsx     bootstrap and page selection
   router/               minimal History-API router + route helpers

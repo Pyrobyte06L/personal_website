@@ -180,6 +180,9 @@ Changes made after analysing the brief together with the AI assistant:
 - The contact form calls `/api/contact.php`; until the PHP endpoint exists the form shows the localized "server error" message (this already demonstrates AC-08).
 **Iteration 2 — Completion and quality:** B-06 … B-11
 - After the first local run the student reported two defects (AI exchange 02): Kazakh/French pages still showed English placeholders, and the "next" marker on the Plans curve was off the line. Kazakh and French translations were completed (B-06, B-09) and the plot markers are now computed from the curve itself.
+- Two more display defects reported by the student were fixed (axis label clipped in ru/fr; word too long for the smallest golden tile).
+- B-07 done: `public/api/contact.php` + MySQL table, verified with 13 automated checks (`docs/tests/api-test-log.md`).
+- Project cards now link to the real repositories provided by the student.
 
 **Teacher supervision checkpoints**
 

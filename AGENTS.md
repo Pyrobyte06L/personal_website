@@ -15,6 +15,7 @@ npm install
 npm run dev        # http://localhost:5173
 npm run build      # → dist/  (upload contents to InfinityFree htdocs/)
 npm run typecheck
+php -l public/api/contact.php   # syntax check of the API
 ```
 
 ## Hard rules
@@ -26,7 +27,7 @@ npm run typecheck
 5. **Accessibility.** Semantic elements, labels for every control, visible focus, contrast ≥ 4.5:1, `aria-hidden` on decorative SVG/canvas, every animation must have a reduced-motion fallback (`src/styles/motion.css`, `prefersReducedMotion()`).
 6. **Responsive.** No horizontal scroll from 360 px to 1920 px.
 7. **Dependencies.** Keep them minimal. Any new package must be listed with its license in `README.md` and justified in `docs/03-design.md`.
-8. **Secrets.** Never commit `public/api/config.php` or any password/token. Only `config.example.php` is committed.
+8. **Secrets.** Never commit `config.php` (it lives only on the server as `htdocs/api/config.php`) or any password/token. Only `server/config.example.php` is committed.
 
 ## Conventions
 

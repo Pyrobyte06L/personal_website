@@ -52,8 +52,10 @@ personal_website/
 │   ├── favicon.svg
 │   └── api/
 │       ├── contact.php        # POST endpoint
-│       ├── config.example.php # template (real config.php is git-ignored)
-│       └── schema.sql         # CREATE TABLE messages
+│       └── .htaccess          # denies access to config.php
+├── server/                    # NOT deployed automatically
+│   ├── schema.sql             # CREATE TABLE messages (run once in phpMyAdmin)
+│   └── config.example.php     # template; the real htdocs/api/config.php exists only on the server
 ├── src/
 │   ├── main.tsx, App.tsx      # bootstrap + page selection
 │   ├── router/                # Router.tsx (History API, <Link>), routes.ts
@@ -95,7 +97,7 @@ Sequence diagram: `docs/diagrams/sequence-language-switch.mmd` · Image: `docs/d
 | Structured facts (projects, subjects, links) | `src/data/*.ts` | Typed, reused by all languages |
 | Language and theme preference | Browser `localStorage` (`lang`, `theme`) | Per-visitor convenience; no cookies, nothing sent to the server |
 | Contact messages | MySQL table `messages` (id, name, email, message, lang, ip_hash, created_at) | Only server-side data; read by the owner in phpMyAdmin |
-| DB credentials | `public/api/config.php` on the server only | Excluded from Git (NFR-05) |
+| DB credentials | `htdocs/api/config.php` on the server only (template in `server/config.example.php`) | Excluded from Git (NFR-05) |
 
 The visitor's IP address is not stored in plain form: only a salted SHA-256 hash is kept, to enforce the rate limit.
 
