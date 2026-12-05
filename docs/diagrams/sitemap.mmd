@@ -1,0 +1,10 @@
+flowchart TD
+    ROOT["/ (root)<br/>redirect to saved or browser language"] --> L["/:lang/ — Home<br/>lang ∈ {kk, ru, en, fr}"]
+    L --> E["/:lang/education<br/>KBTU · major · high school · learning portfolio"]
+    L --> P["/:lang/projects<br/>experience · projects"]
+    L --> A["/:lang/activities<br/>achievements · extracurricular · hobbies"]
+    L --> PL["/:lang/plans<br/>study & career plans"]
+    L --> C["/:lang/contact<br/>form · links · protected e-mail"]
+    L -.footer.-> PR["/:lang/privacy<br/>privacy statement"]
+    L -.unknown URL.-> NF["404 page<br/>(localized)"]
+    C -->|POST JSON| API[("/api/contact.php<br/>→ MySQL")]

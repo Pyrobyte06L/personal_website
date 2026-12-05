@@ -1,0 +1,34 @@
+flowchart LR
+    subgraph Browser["Visitor's browser"]
+        direction TB
+        subgraph SPA["React SPA (static build)"]
+            direction TB
+            APP["App + Router<br/>(History API)"] --> LAYOUT["LangLayout"]
+            LAYOUT --> HEADER["Header<br/>Nav · LanguageSwitcher · ThemeToggle"]
+            LAYOUT --> PAGES["Pages<br/>Home · Education · Projects<br/>Activities · Plans · Contact<br/>Privacy · NotFound"]
+            LAYOUT --> FOOTER["Footer"]
+            PAGES --> UI["Reusable UI<br/>Section · Card · Timeline · Reveal"]
+            PAGES --> FORM["ContactForm"]
+            I18N["I18nProvider<br/>(t, tl, EN fallback)"] --> LOC[("locales<br/>kk · ru · en · fr .json")]
+            PAGES --> I18N
+            HEADER --> I18N
+            PAGES --> DATA["data modules<br/>projects · subjects · links"]
+        end
+        LS[("localStorage<br/>lang · theme")]
+        LAYOUT --> LS
+    end
+
+    subgraph Host["InfinityFree (Apache + PHP 8.4)"]
+        direction TB
+        HT[".htaccess<br/>HTTPS redirect · SPA rewrite<br/>security headers · UTF-8"]
+        STATIC["Static files<br/>index.html · assets/*"]
+        PHP["api/contact.php"]
+        CFG["config.php<br/>(DB credentials, not in Git)"]
+        PHP --> CFG
+    end
+    DB[("MySQL<br/>messages table")]
+
+    Browser -- "HTTPS GET" --> HT
+    HT --> STATIC
+    FORM -- "HTTPS POST JSON" --> PHP
+    PHP -- "PDO prepared statements" --> DB

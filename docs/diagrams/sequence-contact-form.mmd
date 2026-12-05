@@ -1,0 +1,33 @@
+sequenceDiagram
+    autonumber
+    actor V as Visitor
+    participant F as ContactForm (React)
+    participant API as /api/contact.php (PHP 8.4)
+    participant DB as MySQL (messages)
+
+    V->>F: Fill in name, e-mail, message and press "Send"
+    F->>F: Client-side validation
+    alt invalid input
+        F-->>V: Localized error next to each invalid field (no request sent)
+    else valid input
+        F->>API: POST JSON {name, email, message, lang, website(honeypot)}
+        API->>API: Check method, size, honeypot, server-side validation
+        alt validation fails
+            API-->>F: 422 {errors: {field: code}}
+            F-->>V: Error codes translated into the current language
+        else valid
+            API->>DB: SELECT COUNT(*) by ip_hash in last 10 min (prepared)
+            alt rate limit exceeded
+                API-->>F: 429 {error: "rate_limited"}
+                F-->>V: Localized "too many messages" notice
+            else allowed
+                API->>DB: INSERT message (prepared statement)
+                DB-->>API: OK
+                API-->>F: 201 {ok: true}
+                F-->>V: Localized success message, form cleared
+            end
+        end
+    end
+    opt network or server failure
+        F-->>V: Localized error, entered text kept in the form
+    end

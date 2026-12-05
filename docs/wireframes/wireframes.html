@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Low-fi wireframes</title>
+<style>
+*{box-sizing:border-box} body{font-family:"Comic Neue","Segoe Print",cursive,sans-serif;background:#fff;color:#333;margin:0;padding:20px}
+.frame{border:2px solid #333;background:#fafafa;margin:0 0 30px;position:relative;display:inline-block;vertical-align:top}
+.desk{width:1200px;min-height:760px}.mob{width:375px;min-height:760px;border-radius:24px}
+.cap{font:bold 14px monospace;background:#333;color:#fff;padding:4px 10px;display:inline-block}
+.hdr{display:flex;align-items:center;justify-content:space-between;border-bottom:2px dashed #999;padding:14px 20px}
+.box{border:2px solid #777;border-radius:6px;padding:10px;margin:8px 0;background:#fff;font-size:14px}
+.ph{background:repeating-linear-gradient(45deg,#eee,#eee 8px,#ddd 8px,#ddd 16px)}
+.line{height:10px;background:#ccc;border-radius:4px;margin:7px 0}.w60{width:60%}.w80{width:80%}.w40{width:40%}.w30{width:30%}
+.row{display:flex;gap:16px}.col{flex:1}.pad{padding:20px}
+.btn{display:inline-block;border:2px solid #333;border-radius:20px;padding:6px 14px;font-size:13px;margin:4px 4px 0 0;background:#fff}
+.lang{border:2px solid #333;border-radius:6px;padding:4px 8px;font-size:12px}
+.nav span{margin:0 10px;font-size:14px;text-decoration:underline}
+.ftr{border-top:2px dashed #999;padding:14px 20px;font-size:12px;position:absolute;bottom:0;left:0;right:0}
+.note{color:#c0392b;font-size:12px;font-style:italic}
+.burger{font-size:22px;border:2px solid #333;border-radius:6px;padding:0 8px}
+.overlay{position:absolute;top:96px;left:0;right:0;bottom:0;background:#fff;border-top:2px solid #333;padding:20px}
+.overlay div{font-size:20px;padding:10px 0;border-bottom:1px dashed #aaa}
+h1,h2,h3{margin:6px 0}
+input,textarea{width:100%;border:2px solid #777;border-radius:6px;padding:8px;font:inherit;background:#fff}
+.err{border-color:#c0392b}
+</style></head><body>
+
+<div class="frame desk" id="desktop-home"><div class="cap">Desktop · Home</div>
+<div class="hdr"><b>Miroslav Sklyar</b><div class="nav"><span>Education</span><span>Projects</span><span>Activities</span><span>Plans</span><span>Contact</span></div><div><span class="lang">KK · RU · EN · FR ▾</span> <span class="lang">☾</span></div></div>
+<div class="pad"><div class="row"><div class="col" style="flex:2"><h1>Hi, I'm Miroslav</h1><div class="line w80"></div><div class="line w60"></div><div class="line w40"></div><span class="btn">See projects →</span><span class="btn">Contact</span><p class="note">Short intro: 3rd-year KBTU student, ML / Data direction</p></div>
+<div class="col box ph" style="min-height:200px">decorative topographic lines (mountains motif) — no photo</div></div>
+<h3>Highlights</h3><div class="row"><div class="col box">🏆 Bastau Hackathon winner<div class="line w80"></div></div><div class="col box">💼 SWE Intern, Bastau<div class="line w60"></div></div><div class="col box">🎓 KBTU, Computer Systems &amp; Software<div class="line w60"></div></div></div>
+<h3>Explore</h3><div class="row"><div class="col box">Education →</div><div class="col box">Projects →</div><div class="col box">Activities →</div><div class="col box">Plans →</div></div></div>
+<div class="ftr">© 2026 · GitHub · LinkedIn · <u>Privacy</u> · language selector repeated</div></div>
+
+<div class="frame desk" id="desktop-education"><div class="cap">Desktop · Education</div>
+<div class="hdr"><b>Miroslav Sklyar</b><div class="nav"><span><b>Education</b></span><span>Projects</span><span>Activities</span><span>Plans</span><span>Contact</span></div><div><span class="lang">KK · RU · EN · FR ▾</span> <span class="lang">☾</span></div></div>
+<div class="pad"><h2>Education</h2><div class="row"><div class="col"><h3>Timeline</h3><div class="box">2024 — 2028 · KBTU · Computer Systems and Software<div class="line w60"></div></div><div class="box">… — 2024 · Gymnasium No. 4 (Almaty) · chem-bio class<div class="line w40"></div></div></div>
+<div class="col" style="flex:2"><h3>Learning portfolio</h3><div><span class="btn"><b>Completed</b></span><span class="btn">In progress</span><span class="btn">Planned</span> <span class="note">← tabs / filter</span></div>
+<div class="row"><div class="col box">Algorithms &amp; Data Structures<div class="line w80"></div><div class="line w60"></div><span class="note">tag: Year 2</span></div><div class="col box">Introduction to ML<div class="line w80"></div><span class="note">→ related project</span></div></div>
+<div class="row"><div class="col box">OOP and Design<div class="line w80"></div></div><div class="col box">Operating Systems<div class="line w80"></div></div></div>
+<div class="box">General education: names only (one line)</div></div></div></div>
+<div class="ftr">© 2026 · GitHub · LinkedIn · <u>Privacy</u></div></div>
+
+<div class="frame desk" id="desktop-contact"><div class="cap">Desktop · Contact</div>
+<div class="hdr"><b>Miroslav Sklyar</b><div class="nav"><span>Education</span><span>Projects</span><span>Activities</span><span>Plans</span><span><b>Contact</b></span></div><div><span class="lang">KK · RU · EN · FR ▾</span> <span class="lang">☾</span></div></div>
+<div class="pad"><h2>Contact</h2><div class="row"><div class="col" style="flex:2"><label>Name</label><input><label>E-mail</label><input class="err" value="not-an-email"><div class="note">⚠ localized validation message under the field</div><label>Message</label><textarea rows="5"></textarea><span class="btn">Send</span><p class="note">hidden honeypot field · success / error banner appears here</p></div>
+<div class="col"><div class="box">GitHub →</div><div class="box">LinkedIn →</div><div class="box">✉ [ Show e-mail ] <span class="note">revealed on click</span></div><div class="box">Privacy note: what the form stores<div class="line w80"></div></div></div></div></div>
+<div class="ftr">© 2026 · GitHub · LinkedIn · <u>Privacy</u></div></div>
+
+<div class="frame mob" id="mobile-home"><div class="cap">Mobile · Home</div>
+<div class="hdr"><b>M. Sklyar</b><div><span class="lang">EN ▾</span> <span class="burger">≡</span></div></div>
+<div class="pad"><h2>Hi, I'm Miroslav</h2><div class="line w80"></div><div class="line w60"></div><span class="btn">Projects →</span><div class="box ph" style="height:110px">topographic lines</div>
+<div class="box">🏆 Hackathon winner</div><div class="box">💼 SWE Intern, Bastau</div><div class="box">🎓 KBTU</div><p class="note">cards stack in one column</p></div>
+<div class="ftr">GitHub · LinkedIn · Privacy</div></div>
+
+<div class="frame mob" id="mobile-menu"><div class="cap">Mobile · Menu open</div>
+<div class="hdr"><b>M. Sklyar</b><div><span class="lang">EN ▾</span> <span class="burger">✕</span></div></div>
+<div class="overlay"><div>Home</div><div>Education</div><div>Projects</div><div>Activities</div><div>Plans</div><div>Contact</div>
+<p style="font-size:14px">Language:</p><span class="btn">Қазақша</span><span class="btn">Русский</span><span class="btn"><b>English</b></span><span class="btn">Français</span><p style="font-size:14px">Theme: <span class="btn">☾ / ☀</span></p><p class="note">menu closes after choosing a page; focus trapped while open</p></div></div>
+
+<div class="frame mob" id="mobile-projects"><div class="cap">Mobile · Projects</div>
+<div class="hdr"><b>M. Sklyar</b><div><span class="lang">EN ▾</span> <span class="burger">≡</span></div></div>
+<div class="pad"><h2>Projects</h2><div class="box"><b>Experience</b> · SWE Intern, Bastau<div class="line w80"></div></div>
+<div class="box"><b>KBTU Study Hub</b><div class="line w80"></div><span class="btn">Angular</span><span class="btn">Django</span><br><u>GitHub ↗</u></div>
+<div class="box"><b>Bank Marketing</b><div class="line w80"></div><span class="btn">scikit-learn</span><br><u>GitHub ↗</u></div>
+<div class="box"><b>SignText</b> <span class="note">in progress</span><div class="line w60"></div></div><div class="box"><b>Research Univ. System</b><div class="line w60"></div></div></div>
+<div class="ftr">GitHub · LinkedIn · Privacy</div></div>
+</body></html>

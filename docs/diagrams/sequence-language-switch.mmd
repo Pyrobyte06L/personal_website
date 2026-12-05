@@ -1,0 +1,18 @@
+sequenceDiagram
+    autonumber
+    actor V as Visitor
+    participant S as LanguageSwitcher
+    participant R as Router (History API)
+    participant L as LangLayout
+    participant I as I18nProvider
+    participant D as document / localStorage
+
+    V->>S: Choose "Қазақша" while on /en/projects
+    S->>R: navigate("/kk/projects") (only the language prefix changes)
+    R->>L: Render route with param lang = "kk"
+    L->>L: Validate lang (unknown → redirect to /en/)
+    L->>I: lang = "kk"
+    I-->>L: Kazakh strings from kk.json
+    L->>D: <html lang="kk">, localized <title> and meta description
+    L->>D: localStorage["lang"] = "kk"
+    L-->>V: Same page re-rendered in Kazakh

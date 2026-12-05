@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>
+:root{--bg:#0b1020;--fg:#e8e6df;--dim:#8b91a7;--gold:#d9a94e;--line:rgba(217,169,78,.18)}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--fg);font-family:"DejaVu Sans",sans-serif;width:1360px}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:32px 32px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 80px;position:relative;z-index:2;font-size:14px}
+.logo{font-family:"DejaVu Serif",serif;font-size:20px} .logo b{color:var(--gold)}
+nav a{color:var(--dim);margin:0 14px;text-decoration:none;font-family:"DejaVu Sans Mono",monospace;font-size:13px} nav a .i{color:var(--gold)}
+.pill{border:1px solid #2a3150;border-radius:999px;padding:6px 12px;font-family:monospace;font-size:12px;color:var(--dim)} .pill b{color:var(--fg)}
+.hero{position:relative;margin:10px 80px 0;width:1200px;height:742px}
+svg.spiral{position:absolute;inset:0;overflow:visible}
+.sq{fill:none;stroke:var(--line);stroke-width:1} .fn{fill:rgba(217,169,78,.45);font:11px "DejaVu Sans Mono",monospace}
+.sp{fill:none;stroke:var(--gold);stroke-width:2.2;filter:drop-shadow(0 0 6px rgba(217,169,78,.55))}
+.node{fill:rgba(232,230,223,.35)} .edge{stroke:rgba(232,230,223,.08);stroke-width:1}
+.intro{position:absolute;left:0;top:0;width:742px;height:742px;padding:150px 70px 0 60px}
+.eq{font-family:"DejaVu Sans Mono",monospace;color:var(--gold);font-size:13px;letter-spacing:.5px}
+h1{font-family:"DejaVu Serif",serif;font-weight:400;font-size:66px;line-height:1.05;margin:18px 0 22px} h1 i{color:var(--gold);font-style:italic}
+.lead{color:var(--dim);font-size:17px;line-height:1.6;max-width:520px}
+.cta{margin-top:30px;display:flex;gap:12px} .btn{border:1px solid var(--gold);color:var(--gold);padding:11px 20px;border-radius:4px;font-family:monospace;font-size:13px} .btn.f{background:var(--gold);color:var(--bg)}
+.tile{position:absolute;background:rgba(11,16,32,.55);display:flex;flex-direction:column;justify-content:flex-end;border:1px solid transparent;overflow:hidden}
+.tile:first-of-type{border-color:rgba(217,169,78,.5);background:rgba(217,169,78,.06)}
+.tn{font-family:monospace;color:var(--gold)} .tt{font-family:"DejaVu Serif",serif} .ts{color:var(--fg);font-size:13px;margin-top:6px} .dim{color:var(--dim)}
+.spark{position:absolute;top:44px;right:34px;width:140px;color:var(--dim);font:11px monospace;text-align:right} .loss{fill:none;stroke:var(--gold);stroke-width:1.6}
+.scroll{text-align:center;color:var(--dim);font:12px monospace;padding:26px 0 30px}
+.note{position:absolute;font:12px monospace;color:#ff8a7a;background:rgba(0,0,0,.7);padding:4px 8px;border:1px dashed #ff8a7a;z-index:5}
+</style></head><body><div style="position:relative">
+<div class="grid"></div>
+<header><div class="logo">M<b>.</b>Sklyar</div><nav><a><span class="i">01</span> home</a><a><span class="i">02</span> projects</a><a><span class="i">03</span> education</a><a><span class="i">04</span> activities</a><a><span class="i">05</span> plans</a><a><span class="i">06</span> contact</a></nav>
+<div style="display:flex;gap:8px"><span class="pill">kk · ru · <b>en</b> · fr</span><span class="pill">☾</span></div></header>
+<div class="hero">
+<svg class="spiral" viewBox="0 0 1200 741.64"><g><line x1="60" y1="90" x2="140" y2="60" class="edge"/><line x1="140" y1="60" x2="220" y2="120" class="edge"/><line x1="120" y1="170" x2="220" y2="120" class="edge"/><line x1="220" y1="120" x2="300" y2="70" class="edge"/><line x1="220" y1="120" x2="260" y2="210" class="edge"/><line x1="300" y1="70" x2="380" y2="150" class="edge"/><line x1="260" y1="210" x2="380" y2="150" class="edge"/><line x1="90" y1="260" x2="200" y2="300" class="edge"/><line x1="200" y1="300" x2="330" y2="330" class="edge"/><line x1="330" y1="330" x2="420" y2="260" class="edge"/><line x1="380" y1="150" x2="420" y2="260" class="edge"/><line x1="380" y1="150" x2="500" y2="120" class="edge"/><line x1="420" y1="260" x2="560" y2="230" class="edge"/><line x1="470" y1="350" x2="560" y2="230" class="edge"/><line x1="120" y1="170" x2="90" y2="260" class="edge"/><circle cx="60" cy="90" r="2.2" class="node"/><circle cx="140" cy="60" r="2.2" class="node"/><circle cx="120" cy="170" r="2.2" class="node"/><circle cx="220" cy="120" r="2.2" class="node"/><circle cx="300" cy="70" r="2.2" class="node"/><circle cx="260" cy="210" r="2.2" class="node"/><circle cx="380" cy="150" r="2.2" class="node"/><circle cx="90" cy="260" r="2.2" class="node"/><circle cx="200" cy="300" r="2.2" class="node"/><circle cx="330" cy="330" r="2.2" class="node"/><circle cx="420" cy="260" r="2.2" class="node"/><circle cx="500" cy="120" r="2.2" class="node"/><circle cx="470" cy="350" r="2.2" class="node"/><circle cx="560" cy="230" r="2.2" class="node"/></g><rect x="0.0" y="0.0" width="741.6" height="741.6" class="sq"/><text x="733.6" y="16.0" class="fn" text-anchor="end">89</text><rect x="741.6" y="0.0" width="458.4" height="458.4" class="sq"/><text x="1192.0" y="16.0" class="fn" text-anchor="end">55</text><rect x="916.7" y="458.4" width="283.3" height="283.3" class="sq"/><text x="1192.0" y="474.4" class="fn" text-anchor="end">34</text><rect x="741.6" y="566.6" width="175.1" height="175.1" class="sq"/><text x="908.7" y="582.6" class="fn" text-anchor="end">21</text><rect x="741.6" y="458.4" width="108.2" height="108.2" class="sq"/><text x="841.8" y="474.4" class="fn" text-anchor="end">13</text><rect x="849.8" y="458.4" width="66.9" height="66.9" class="sq"/><text x="908.7" y="474.4" class="fn" text-anchor="end">8</text><rect x="875.4" y="525.2" width="41.3" height="41.3" class="sq"/><text x="908.7" y="541.2" class="fn" text-anchor="end">5</text><rect x="849.8" y="541.0" width="25.5" height="25.5" class="sq"/><rect x="849.8" y="525.2" width="15.8" height="15.8" class="sq"/><path d="M 0 741.64 A 741.64 741.64 0 0 1 741.64 0.00 A 458.36 458.36 0 0 1 1200.00 458.36 A 283.28 283.28 0 0 1 916.72 741.64 A 175.08 175.08 0 0 1 741.64 566.56 A 108.20 108.20 0 0 1 849.84 458.36 A 66.87 66.87 0 0 1 916.72 525.23 A 41.33 41.33 0 0 1 875.39 566.56 A 25.54 25.54 0 0 1 849.84 541.02 A 15.79 15.79 0 0 1 865.63 525.23" class="sp"/></svg>
+<div class="intro"><div class="eq">φ = (1 + √5) / 2 ≈ 1.618</div>
+<h1>Miroslav<br>Sklyar<i>.</i></h1>
+<p class="lead">3rd-year Computer Systems &amp; Software student at KBTU, moving from software engineering toward machine learning and data science.</p>
+<div class="cta"><span class="btn f">explore projects →</span><span class="btn">get in touch</span></div></div>
+<div class="tile" style="left:741.6px;top:0.0px;width:458.4px;height:458.4px;padding:33px">
+<div class="tn" style="font-size:14px">§2</div><div class="tt" style="font-size:30px">Projects</div><div class="ts">SWE intern · 4 projects</div><div class="ts dim">Bastau · Study Hub · SignText</div><div class="spark"><svg viewBox="0 0 120 40"><path d="M0 4 C20 30,40 34,60 36 S100 38,120 38" class="loss"/></svg><span>loss ↓</span></div></div><div class="tile" style="left:916.7px;top:458.4px;width:283.3px;height:283.3px;padding:20px">
+<div class="tn" style="font-size:14px">§3</div><div class="tt" style="font-size:30px">Education</div><div class="ts">KBTU · CSS · 2024–2028</div><div class="ts dim"></div></div><div class="tile" style="left:741.6px;top:566.6px;width:175.1px;height:175.1px;padding:13px">
+<div class="tn" style="font-size:9px">§4</div><div class="tt" style="font-size:19px">Activities</div></div><div class="tile" style="left:741.6px;top:458.4px;width:108.2px;height:108.2px;padding:8px">
+<div class="tn" style="font-size:9px">§5</div><div class="tt" style="font-size:12px">Plans</div></div><div class="tile" style="left:849.8px;top:458.4px;width:66.9px;height:66.9px;padding:5px">
+<div class="tn" style="font-size:9px">§6</div><div class="tt" style="font-size:10px">Contact</div></div>
+</div>
+<div class="scroll">scroll ↓ &nbsp; f(t) = journey</div>
+<div class="note" style="left:90px;top:96px">anim: squares appear 1,1,2,3,5… then the golden spiral draws itself</div>
+<div class="note" style="left:640px;top:700px">anim: hover a tile → its spiral arc glows, tile lifts</div>
+<div class="note" style="left:120px;top:640px">bg: neural-net nodes react to the cursor, pulses run along edges</div>
+</div></body></html>
